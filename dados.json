@@ -1,0 +1,30 @@
+{
+    "siteTitle": "AIM",
+    "entranceText": "TESTE",
+    "entranceSub": "clique em qualquer lugar para entrar",
+    "heroTitle": "AIM",
+    "heroSubtitle": "COLETIVO • COMUNIDADE • MEMBROS",
+    "accentColor": "#8b5cf6",
+    "bgUrl": "",
+    "bgBlur": 6,
+    "bgDim": 68,
+    "musicUrl": "",
+    "profiles": [
+        {
+            "id": "usr_1",
+            "name": "Fundador",
+            "role": "Owner • Dev",
+            "discordId": "",
+            "avatar": "",
+            "bio": "Construindo projetos e comunidades.",
+            "socials": {
+                "discord": "https://discord.com",
+                "instagram": "",
+                "github": "",
+                "tiktok": "",
+                "youtube": "",
+                "website": ""
+            }
+        }
+    ]
+}
