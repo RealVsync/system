@@ -1,0 +1,2296 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Geist+Mono:wght@300..600&family=Inter:wght@300;400;500;600;700;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --aim-ink-1:oklch(0.000000 0.000000 0.000);
+  --aim-ink-2:oklch(0.114918 0.000000 0.000);
+  --aim-ink-3:oklch(0.144788 0.000000 0.000);
+  --aim-ink-4:oklch(0.173042 0.000000 0.000);
+  --aim-ink-5:oklch(0.226450 0.000000 0.000);
+  --aim-ink-6:oklch(0.285017 0.000000 0.000);
+  --aim-ink-7:oklch(0.869944 0.000000 0.000);
+  --aim-ink-8:oklch(1.000000 0.000000 0.000);
+  --aim-ink-9:oklch(0.616707 0.000000 0.000);
+  --aim-ink-10:oklch(0.807796 0.000000 0.000);
+  --aim-ink-11:oklch(1.000000 0.000000 0.000 / 0.03);
+  --aim-ink-12:oklch(0.800349 0.182060 151.711);
+  --aim-ink-15:oklch(0.000000 0.000000 0.000 / 0.9);
+  --aim-ink-25:oklch(1.000000 0.000000 0.000 / 0.1);
+  --aim-ink-28:oklch(0.348460 0.000000 0.000);
+  --aim-ink-32:oklch(0.000000 0.000000 0.000 / 0.6);
+  --aim-ink-34:oklch(0.000000 0.000000 0.000 / 0.7);
+  --aim-ink-35:oklch(0.524304 0.000000 0.000);
+  --aim-ink-36:oklch(1.000000 0.000000 0.000 / 0.06);
+  --aim-ink-37:oklch(1.000000 0.000000 0.000 / 0.5);
+  --aim-ink-38:oklch(1.000000 0.000000 0.000 / 0.14);
+  --aim-ink-39:oklch(0.177638 0.000000 0.000);
+  --aim-ink-40:oklch(0.613283 0.015781 268.404);
+  --aim-ink-41:oklch(0.636975 0.155139 152.264);
+  --aim-ink-43:oklch(0.801142 0.151492 80.547);
+  --aim-ink-45:oklch(0.637281 0.214969 24.730);
+  --aim-ink-47:oklch(0.682953 0.000000 0.000);
+  --aim-ink-49:oklch(1.000000 0.000000 0.000 / 0.08);
+  --aim-ink-50:oklch(1.000000 0.000000 0.000 / 0.07);
+  --aim-ink-54:oklch(1.000000 0.000000 0.000 / 0.55);
+  --aim-ink-55:oklch(1.000000 0.000000 0.000 / 0.25);
+  --aim-ink-56:oklch(1.000000 0.000000 0.000 / 0.85);
+  --aim-ink-57:oklch(1.000000 0.000000 0.000 / 0.45);
+  --aim-ink-58:oklch(0.000000 0.000000 0.000 / 0.82);
+  --aim-ink-59:oklch(0.000000 0.000000 0.000 / 0.88);
+  --aim-ink-60:oklch(1.000000 0.000000 0.000 / 0.6);
+  --aim-ink-61:oklch(1.000000 0.000000 0.000 / 0.05);
+  --aim-ink-62:oklch(1.000000 0.000000 0.000 / 0.75);
+  --aim-ink-63:oklch(1.000000 0.000000 0.000 / 0.3);
+  --aim-ink-64:oklch(0.924940 0.000000 0.000);
+  --aim-ink-66:oklch(0.114918 0.000000 0.000 / 0.96);
+  --aim-ink-67:oklch(1.000000 0.000000 0.000 / 0.15);
+  --aim-ink-68:oklch(0.604577 0.212882 6.783);
+  --aim-ink-69:oklch(0.604577 0.212882 6.783 / 0.75);
+  --aim-ink-70:oklch(0.604577 0.212882 6.783 / 0.35);
+  --aim-ink-71:oklch(0.604577 0.212882 6.783 / 0.95);
+  --aim-ink-72:oklch(0.604577 0.212882 6.783 / 0.55);
+  --aim-ink-77:oklch(0.000000 0.000000 0.000 / 0.55);
+  --aim-ink-79:oklch(0.579510 0.000000 0.000);
+  --aim-ink-80:oklch(0.541706 0.000000 0.000);
+  --aim-ink-81:oklch(0.633429 0.000000 0.000);
+  --aim-ink-90:oklch(0.000000 0.000000 0.000 / 0.35);
+  --aim-ink-93:oklch(0.715474 0.000000 0.000);
+  --aim-ink-101:oklch(0.686223 0.000000 0.000);
+  --aim-ink-112:oklch(0.577436 0.209090 273.850 / 0.45);
+  --aim-ink-117:oklch(0.195735 0.000000 0.000);
+  --aim-ink-118:oklch(0.773104 0.000000 0.000);
+  --aim-ink-119:oklch(0.577436 0.209090 273.850);
+  --aim-ink-122:oklch(0.144788 0.000000 0.000 / 0.8);
+
+  --bg:var(--aim-ink-1);--bg2:var(--aim-ink-2);--graphite:var(--aim-ink-3);--card:var(--aim-ink-4);--border:var(--aim-ink-5);--border-hi:var(--aim-ink-6);
+  --t:var(--aim-ink-8);--m:var(--aim-ink-9);--silver:var(--aim-ink-10);
+  --glass:var(--aim-ink-11);--line:var(--aim-ink-5);
+  --green:var(--aim-ink-12);
+  --accent:#8b5cf6;
+  --col:min(1120px,calc(100% - 48px));--paper:#eceae6;
+}
+
+*{box-sizing:border-box;margin:0}
+html{height:100%;background:var(--bg);scroll-behavior:smooth}
+body{min-height:100%;background:var(--bg);color:var(--t);font-family:'Geist','Inter','Helvetica Neue',Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;-webkit-user-select:none;user-select:none}
+input,textarea,select{user-select:text;-webkit-user-select:text}
+body:not(.entered),body.trans{overflow:hidden}
+
+/* ── BG layers ── */
+#bgmedia{position:fixed;inset:0;z-index:0;object-fit:cover;width:100%;height:100%;display:none}
+#bgimg{position:fixed;inset:-30px;z-index:0;background:center/cover;display:none}
+#bgmedia,#bgimg{opacity:0;transform:scale(1.08);transition:opacity 1.4s .25s,transform 2.2s cubic-bezier(.2,.7,.2,1)}
+body.trans #bgmedia,body.trans #bgimg{transition:opacity .9s,transform 1.8s cubic-bezier(.2,.7,.2,1)}
+body.entered #bgmedia,body.entered #bgimg{opacity:1;transform:none}
+#dim{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:0;background:rgba(0,0,0,.68);transition:opacity 1.4s .25s}
+body.entered #dim{opacity:1}
+.vignette{position:fixed;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse at center,transparent 40%,var(--aim-ink-15) 100%)}
+
+/* ══════════════════════════════════════════
+   INTRO — WORDMARK GIGANTE (CLICK TO ENTER)
+══════════════════════════════════════════ */
+#intro{position:fixed;inset:0;z-index:10;cursor:pointer;overflow:hidden;background:#000!important;transition:opacity .4s ease}
+#intro.zoom{cursor:default;background:transparent!important;transition:background 0s}
+#intro.out{opacity:0!important;pointer-events:none;transition:opacity .35s ease!important}
+#intro.zoom .intro-bar{opacity:0!important;transition:opacity .4s;animation:none}
+
+.intro-bar{position:absolute;top:22px;left:50%;transform:translateX(-50%);
+  width:var(--col);height:40px;display:flex;align-items:center;gap:12px;z-index:5;
+  opacity:0;animation:fadeDown 1s .3s forwards}
+.intro-bar .logo-wrap{display:flex;align-items:center;gap:10px}
+.intro-bar .logo{width:24px;height:24px;border-radius:50%;background:var(--paper);border:0;display:grid;place-items:center;overflow:hidden;flex:none;font-weight:800;font-size:7px;color:#000}
+.intro-bar b{font-size:14px;font-weight:700;letter-spacing:0;color:var(--aim-ink-8)}
+.intro-bar .sp{flex:1}
+.intro-bar .lock{display:flex;align-items:center;gap:8px;font-family:inherit;font-size:14px;font-weight:700;letter-spacing:-.01em;text-transform:none;color:#fff}
+.dc-link{text-decoration:none;color:var(--aim-ink-10);pointer-events:auto;transition:color .2s}
+.dc-link:hover{color:#fff}
+
+#aim-big{position:absolute;left:0;top:0;width:100%;height:100%;z-index:5;pointer-events:none;background:var(--paper);
+  --ratio:3.6;--wb:min(94vw,calc(62vh * var(--ratio)));--hb:calc(var(--wb)/var(--ratio));--k:26;
+  --aim-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 333'%3E%3Ctext x='600' y='285' text-anchor='middle' font-family='Helvetica Neue,Arial,sans-serif' font-weight='800' font-size='340' letter-spacing='-4'%3EAIM%3C/text%3E%3C/svg%3E");
+  -webkit-mask-image:var(--aim-mask);mask-image:var(--aim-mask);-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;
+  -webkit-mask-size:var(--wb) var(--hb);mask-size:var(--wb) var(--hb);
+  -webkit-mask-position:calc(50vw - var(--wb)/2) calc(50vh - var(--hb)/2);mask-position:calc(50vw - var(--wb)/2) calc(50vh - var(--hb)/2);
+  will-change:mask-size,mask-position;
+  animation:aimIn 1.6s .4s cubic-bezier(.16,1,.3,1) backwards}
+@keyframes aimIn{from{opacity:0;filter:blur(16px)}}
+
+#intro.zoom #aim-big{animation:none!important;background-color:#000;
+  transition:background-color .5s .55s linear,mask-size 1.2s cubic-bezier(.7,0,.3,1),-webkit-mask-size 1.2s cubic-bezier(.7,0,.3,1),mask-position 1.2s cubic-bezier(.7,0,.3,1),-webkit-mask-position 1.2s cubic-bezier(.7,0,.3,1)!important;
+  -webkit-mask-size:calc(var(--wb)*var(--k)) calc(var(--hb)*var(--k));mask-size:calc(var(--wb)*var(--k)) calc(var(--hb)*var(--k));
+  -webkit-mask-position:calc(50vw - var(--wb)*.03 - var(--k)*var(--wb)*.47) calc(50vh - var(--hb)*.02 - var(--k)*var(--hb)*.48);
+  mask-position:calc(50vw - var(--wb)*.03 - var(--k)*var(--wb)*.47) calc(50vh - var(--hb)*.02 - var(--k)*var(--hb)*.48)}
+
+#intro-center{position:absolute;left:50%;bottom:7vh;transform:translateX(-50%);z-index:5;
+  display:flex;flex-direction:column;align-items:center;text-align:center;pointer-events:none;width:100%;padding:0 16px}
+.enter{font-family:'Geist','Inter',sans-serif;font-size:clamp(14px,1.4vw,20px);font-weight:500;line-height:1.2;
+  letter-spacing:.28em;padding-left:.28em;text-transform:uppercase;color:#fff;text-shadow:0 0 18px rgba(255,255,255,.35);
+  animation:enterIn 1.8s .8s cubic-bezier(.16,1,.3,1) backwards,breathe 3s 2.6s ease-in-out infinite}
+@keyframes enterIn{from{opacity:0;letter-spacing:.7em;filter:blur(14px)}}
+@keyframes breathe{50%{opacity:.65}}
+@keyframes fadeDown{from{opacity:0;transform:translate(-50%,-12px)}to{opacity:1;transform:translateX(-50%)}}
+@keyframes blink{50%{opacity:.35}}
+
+/* ══════════════════════════════════════════
+   MAIN CONTENT
+══════════════════════════════════════════ */
+#main{position:relative;z-index:5;min-height:100vh;visibility:hidden;display:flex;flex-direction:column}
+#main.on{visibility:visible;animation:arriveSoft .5s cubic-bezier(.22,1,.36,1)}
+@keyframes arriveSoft{from{opacity:0}to{opacity:1}}
+
+/* Topbar minimalista */
+#topbar{
+  position:fixed;top:22px;left:50%;transform:translateX(-50%);
+  width:var(--col);height:auto;padding:0;gap:12px;border-radius:0;
+  background:transparent!important;border:0!important;box-shadow:none!important;z-index:20;
+  display:flex;align-items:center;flex-wrap:wrap;
+  opacity:0;visibility:hidden;transition:opacity .5s .2s,visibility 0s .2s
+}
+body.entered #topbar{opacity:1;visibility:visible}
+.topbar-logo{width:24px;height:24px;border-radius:50%;background:var(--paper);color:#000;border:0;display:grid;place-items:center;overflow:hidden;flex:none;font-weight:900;font-size:7px;cursor:pointer;user-select:none}
+#topbar b{font-size:14px;letter-spacing:-.01em;font-weight:700;cursor:pointer;user-select:none}
+#topbar .sp{flex:1}
+.online-badge{font-size:12px;color:var(--m);display:flex;align-items:center;gap:7px}
+.odot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 8px var(--green);animation:blink 2s ease-in-out infinite}
+.inv{display:flex;align-items:center;gap:7px;padding:0;border-radius:0;color:var(--t);text-decoration:none;font-size:13px;font-weight:700;letter-spacing:-.01em;border:0!important;background:none!important;transition:.2s;white-space:nowrap;cursor:pointer;font-family:inherit}
+.inv:hover{color:var(--accent)}
+.admin-pill-top{
+  padding:5px 11px!important;border-radius:99px!important;
+  border:1px solid rgba(255,255,255,.14)!important;
+  background:rgba(15,15,18,.78)!important;
+  backdrop-filter:blur(8px);font-size:12px!important
+}
+.admin-pill-top:hover{border-color:var(--accent)!important;color:#fff!important}
+
+/* Oculta controles administrativos até a senha ser validada */
+body:not(.admin-unlocked) .admin-only,
+body:not(.admin-unlocked) .card-edit-btn,
+body:not(.admin-unlocked) .av-edit{display:none!important}
+
+/* Hero */
+.hero{position:relative;height:100vh;height:100svh;min-height:520px}
+.hwrap{position:absolute;left:50%;transform:translateX(-50%);bottom:7vh;width:var(--col);display:flex;align-items:flex-end;justify-content:space-between;gap:28px}
+.sicon{display:grid;place-items:center;width:80px;height:80px;border-radius:18px;background:var(--graphite) center/cover;border:1px solid var(--border);box-shadow:0 10px 40px var(--aim-ink-34);margin-bottom:20px;overflow:hidden}
+.sicon.text-icon{font-weight:900;font-size:20px;letter-spacing:0;color:#fff}
+.hero h1{font-size:clamp(80px,13vw,170px);line-height:1;letter-spacing:-.03em;font-weight:900;background:linear-gradient(170deg,var(--aim-ink-8) 30%,var(--aim-ink-35));-webkit-background-clip:text;background-clip:text;color:transparent}
+.htag{font-size:clamp(13px,1.3vw,16px);font-family:'Geist Mono','JetBrains Mono',monospace;letter-spacing:.14em;font-weight:500;color:var(--m);padding-bottom:14px;text-align:right}
+.cue{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--glass);color:var(--t);display:grid;place-items:center;cursor:pointer;animation:bob 2s ease-in-out infinite}
+.cue svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2}
+@keyframes bob{50%{transform:translate(-50%,7px)}}
+body.entered .sicon{animation:rise .8s .35s backwards}
+body.entered .hero h1{animation:rise .8s .45s backwards}
+body.entered .htag{animation:rise .8s .55s backwards}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}}
+@media(max-width:700px){.hwrap{flex-direction:column;align-items:flex-start;gap:0;bottom:80px}.htag{text-align:left}}
+
+/* Stage / Membros */
+.stage{position:relative;flex:1;display:flex;flex-direction:column;justify-content:flex-start;align-items:center;gap:30px;padding:120px 0 90px;min-height:auto;isolation:isolate}
+.stage::before{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(55% 38% at 50% 62%,color-mix(in srgb, var(--accent) 16%, transparent),transparent 70%)}
+.stage-head{width:var(--col);display:flex;align-items:flex-end;justify-content:space-between;gap:16px}
+.stage-head small{display:flex;align-items:center;gap:9px;font-family:'Geist Mono','JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.34em;text-transform:uppercase;color:var(--aim-ink-79)}
+.stage-head small i{width:6px;height:6px;border-radius:50%;background:var(--accent);box-shadow:0 0 10px var(--accent);animation:blink 2.2s ease-in-out infinite}
+.stage-head h2{margin-top:10px;font-size:clamp(30px,4vw,46px);font-weight:800;letter-spacing:0;line-height:1;background:linear-gradient(180deg,var(--aim-ink-8) 30%,var(--aim-ink-80));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stage-head .sh-count{font-family:'Geist Mono','JetBrains Mono',monospace;font-size:12px;color:var(--aim-ink-81);letter-spacing:.08em;padding:8px 14px;border-radius:99px;border:1px solid var(--aim-ink-49);background:var(--aim-ink-122)}
+.stage-head .sh-count b{color:var(--aim-ink-8);font-weight:600}
+.stage-head .sh-right{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+.stage-head .sh-views{display:inline-flex;align-items:center;gap:8px;letter-spacing:.04em}
+.stage-head .sh-views svg{width:15px;height:15px;fill:none;stroke:var(--aim-ink-8);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 4px var(--aim-ink-57))}
+.sh-action-btn{cursor:pointer;color:var(--aim-ink-8)!important;border-color:var(--aim-ink-25)!important;transition:.2s;font-family:'Geist Mono','JetBrains Mono',monospace}
+.sh-action-btn:hover{background:var(--aim-ink-38)!important;border-color:var(--accent)!important}
+.sh-action-btn.primary{background:color-mix(in srgb, var(--accent) 22%, #121215)!important;border-color:color-mix(in srgb, var(--accent) 55%, transparent)!important}
+
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;width:var(--col)}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.grid{grid-template-columns:1fr}.stage-head{flex-direction:column;align-items:flex-start}}
+
+.empty-team-msg{
+  grid-column:1/-1;text-align:center;padding:54px 20px;border-radius:18px;
+  border:1px dashed var(--border);color:var(--m);font-size:14px;background:rgba(255,255,255,.015)
+}
+
+/* ══════════════════════════════════════════
+   PROFILE CARDS
+══════════════════════════════════════════ */
+.card{
+  --rx:0deg;--ry:0deg;--lift:0px;
+  position:relative;display:flex;flex-direction:column;align-items:center;
+  text-align:center;padding:26px 22px 22px;opacity:0;border-radius:18px;min-width:0;min-height:230px;overflow:hidden;isolation:isolate;
+  background:linear-gradient(180deg,rgba(255,255,255,.025),rgba(255,255,255,0) 60%),#060606;
+  border:1px solid var(--cb,rgba(255,255,255,.07));
+  box-shadow:0 0 var(--cgs,0px) var(--cg,transparent);
+  transform:perspective(1100px) rotateX(var(--rx)) rotateY(var(--ry)) translateY(var(--lift));
+  transition:transform .45s cubic-bezier(.2,.8,.2,1),border-color .35s,box-shadow .35s;
+  will-change:transform
+}
+.card.show{opacity:1;animation:in .65s backwards}
+.card:nth-child(2){animation-delay:.08s}.card:nth-child(3){animation-delay:.16s}.card:nth-child(4){animation-delay:.24s}.card:nth-child(5){animation-delay:.32s}.card:nth-child(6){animation-delay:.4s}
+@keyframes in{from{opacity:0;transform:translateY(16px)}}
+.card.tilting{transition:transform .12s ease-out,border-color .35s,box-shadow .35s}
+.card:hover{--lift:-4px;border-color:var(--cb,rgba(255,255,255,.16));box-shadow:0 30px 60px -30px rgba(0,0,0,.9),0 0 var(--cgs,0px) var(--cg,transparent)}
+
+/* Customize button on card */
+.card-edit-btn{
+  position:absolute;top:12px;right:12px;width:28px;height:28px;border-radius:10px;
+  background:var(--aim-ink-90);border:1px solid var(--aim-ink-25);
+  cursor:pointer;display:grid;place-items:center;opacity:0;transition:.2s;z-index:10;
+  color:var(--aim-ink-37)
+}
+.card:hover .card-edit-btn{opacity:1}
+.card-edit-btn:hover{background:var(--aim-ink-38);color:var(--aim-ink-8);border-color:var(--accent)}
+.card-edit-btn svg{width:13px;height:13px;stroke:currentColor;fill:none;stroke-width:2}
+.card .dc{position:absolute;top:14px;right:16px;font-size:16px;opacity:.9;z-index:4;transition:right .2s}
+body.admin-unlocked .card .dc{right:48px}
+.card .dc:empty{display:none}
+
+/* Avatar */
+.av{--av:96px;position:relative;width:var(--av);height:var(--av);flex:none;margin:0 auto 20px}
+.av .pic{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;background:var(--aim-ink-39);position:relative;z-index:2;box-shadow:0 0 0 1px var(--aim-ink-49),0 12px 30px var(--aim-ink-32)}
+.av-edit{position:absolute;inset:0;border-radius:50%;z-index:4;display:grid;place-items:center;background:var(--aim-ink-77);border:0;padding:0;color:var(--aim-ink-8);cursor:pointer;opacity:0;transition:opacity .2s}
+.av:hover .av-edit,.av-edit:focus-visible{opacity:1}
+.av-edit svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2}
+
+/* Name, Role & Bio */
+.nm{
+  max-width:100%;font-size:22px;font-weight:700;letter-spacing:0;line-height:1.15;
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+  background:linear-gradient(180deg,var(--aim-ink-8) 20%,var(--aim-ink-47));-webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.tg{margin-top:8px;font-size:11px;font-family:'Geist Mono','JetBrains Mono',monospace;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--aim-ink-101);padding:4px 10px;border-radius:99px;border:1px solid var(--aim-ink-49);background:var(--aim-ink-11);display:inline-block}
+.tg:empty{display:none}
+.card .bio{font-size:13px;color:var(--aim-ink-93);margin-top:10px;margin-bottom:12px;line-height:1.4;word-break:break-word;max-width:100%}
+.card .bio:empty{display:none}
+
+/* Quadro do Discord */
+.act{position:relative;display:flex;align-items:center;gap:12px;width:100%;margin-top:4px;padding:6px 28px 6px 0;
+  background:none!important;border:0!important;border-radius:0;text-align:left;min-height:62px;min-width:0}
+.act.is-empty{justify-content:flex-start}
+.dw-av{position:relative;flex:none;width:52px;height:52px}
+.dw-pic{width:100%;height:100%;border-radius:50%;object-fit:cover;background:var(--aim-ink-117);display:block}
+.dw-st{position:absolute;right:-1px;bottom:-1px;width:15px;height:15px;border-radius:50%;border:3px solid var(--aim-ink-3);background:var(--aim-ink-40);z-index:3}
+.dw-st.online{background:var(--aim-ink-41)}.dw-st.idle{background:var(--aim-ink-43)}.dw-st.dnd{background:var(--aim-ink-45)}
+.dw-t{display:flex;flex-direction:column;gap:4px;min-width:0;flex:1}
+.dw-n{display:flex;align-items:center;gap:6px;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dw-n b{font-size:14px;font-weight:700;color:var(--aim-ink-8);min-width:0;overflow:hidden;text-overflow:ellipsis}
+.dw-n span{font-size:12.5px;color:var(--aim-ink-81);overflow:hidden;text-overflow:ellipsis;min-width:0;cursor:copy}
+.dw-n span:hover{color:#fff}
+.dw-bd{display:inline-flex;align-items:center;gap:3px;flex:none}.dw-bd:empty{display:none}
+.dw-bd img{width:15px;height:15px;object-fit:contain;display:block}
+.dw-a{font-size:12.5px;color:var(--aim-ink-118);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dw-a b{color:var(--aim-ink-8);font-weight:600}
+.dw-gi{flex:none;width:40px;height:40px;border-radius:8px;object-fit:cover;background:var(--aim-ink-117);border:1px solid var(--aim-ink-49);position:relative;z-index:1}
+.dw-logo{position:absolute;top:2px;right:0;width:20px;height:20px;color:var(--aim-ink-119);filter:drop-shadow(0 0 6px var(--aim-ink-112))}
+.dw-logo svg{width:100%;height:100%;display:block}
+
+/* Redes sociais */
+.soc{display:flex;gap:20px;justify-content:center;align-items:center;flex-wrap:wrap;width:100%;margin-top:auto;padding-top:18px}
+.soc:empty{display:none}
+.soc a{width:28px;height:28px;display:grid;place-items:center;color:var(--aim-ink-8);text-decoration:none;filter:drop-shadow(0 0 4px var(--aim-ink-54)) drop-shadow(0 0 9px var(--aim-ink-55));transition:transform .2s cubic-bezier(.2,.7,.2,1),filter .2s,color .2s}
+.soc a:hover{transform:translateY(-3px) scale(1.12);filter:drop-shadow(0 0 6px var(--aim-ink-56)) drop-shadow(0 0 14px var(--aim-ink-57))}
+.soc svg{width:20px;height:20px}
+.soc a.s-instagram{color:var(--aim-ink-68);filter:drop-shadow(0 0 4px var(--aim-ink-69)) drop-shadow(0 0 10px var(--aim-ink-70))}
+.soc a.s-instagram:hover{filter:drop-shadow(0 0 7px var(--aim-ink-71)) drop-shadow(0 0 16px var(--aim-ink-72))}
+.soc a.s-discord{color:#7289da;filter:drop-shadow(0 0 4px rgba(114,137,218,.5)) drop-shadow(0 0 9px rgba(114,137,218,.25))}
+.soc a.s-youtube{color:#ff4e45;filter:drop-shadow(0 0 4px rgba(255,78,69,.5)) drop-shadow(0 0 9px rgba(255,78,69,.25))}
+.soc a.s-website{color:var(--accent);filter:drop-shadow(0 0 5px color-mix(in srgb, var(--accent) 55%, transparent))}
+
+/* ══════════════════════════════════════════
+   MODALS (CUSTOMIZE, TEAM MANAGER, AUTH)
+══════════════════════════════════════════ */
+.modal-overlay{
+  position:fixed;inset:0;z-index:50;background:var(--aim-ink-58);
+  display:none;align-items:center;justify-content:center;backdrop-filter:blur(4px)
+}
+.modal-overlay.open{display:flex}
+.cust-modal{
+  width:min(510px,calc(100% - 32px));max-height:92vh;overflow:auto;
+  background:var(--graphite);border:1px solid var(--border);border-radius:20px;
+  padding:26px;display:flex;flex-direction:column;gap:16px;
+  box-shadow:0 30px 80px var(--aim-ink-59)
+}
+.cust-modal::-webkit-scrollbar{width:6px}
+.cust-modal::-webkit-scrollbar-thumb{background:var(--border-hi);border-radius:99px}
+.auth-modal{width:min(360px,calc(100% - 32px))}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+.auth-modal.shake{animation:shake .28s ease-in-out}
+.cust-modal h2{font-size:17px;font-weight:700;display:flex;align-items:center;gap:10px}
+.cust-modal h2 small{font-size:13px;font-weight:500;color:var(--m)}
+.cust-close{margin-left:auto;width:28px;height:28px;border-radius:8px;background:var(--aim-ink-50);border:1px solid var(--aim-ink-25);cursor:pointer;color:var(--aim-ink-60);display:grid;place-items:center;transition:.2s}
+.cust-close:hover{background:var(--aim-ink-38);color:var(--aim-ink-8)}
+.cust-close svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2}
+.cust-section{display:flex;flex-direction:column;gap:8px}
+.cust-label{font-size:11.5px;font-weight:600;letter-spacing:.08em;color:var(--m);text-transform:uppercase}
+.cust-input{background:var(--bg2);border:1px solid var(--border);border-radius:10px;padding:10px 12px;color:var(--aim-ink-8);font-size:14px;font-family:inherit;width:100%;transition:border-color .2s}
+.cust-input:focus{outline:none;border-color:var(--accent)}
+.cust-input.mono{font-family:'Geist Mono','JetBrains Mono',monospace;font-size:13px}
+textarea.cust-input{resize:vertical;min-height:170px;line-height:1.45}
+.auth-input{text-align:center;font-family:'Geist Mono','JetBrains Mono',monospace;font-size:20px;letter-spacing:.35em}
+.font-presets{display:flex;gap:7px;flex-wrap:wrap}
+.fp-btn{padding:7px 13px;border-radius:8px;border:1px solid var(--aim-ink-25);background:var(--aim-ink-61);cursor:pointer;font-size:13px;color:var(--aim-ink-62);transition:.2s}
+.fp-btn:hover,.fp-btn.active{background:var(--aim-ink-38);border-color:var(--accent);color:var(--aim-ink-8)}
+.cu-row{display:flex;gap:8px;align-items:center}
+.cu-row input[type=color]{padding:2px;height:38px;width:54px;flex:none}
+.cu-pic{display:flex;gap:14px;align-items:center}
+.cu-pic img{width:64px;height:64px;border-radius:50%;object-fit:cover;background:var(--aim-ink-39);border:1px solid var(--border);flex:none}
+.cu-pic-btns{display:flex;gap:7px;flex-wrap:wrap}
+.pic-btn{padding:7px 12px;border-radius:8px;border:1px solid var(--aim-ink-25);background:var(--aim-ink-61);cursor:pointer;font-size:12.5px;font-family:inherit;color:var(--aim-ink-62);transition:.2s;white-space:nowrap}
+.pic-btn:hover{background:var(--aim-ink-38);border-color:var(--accent);color:var(--aim-ink-8)}
+.pic-btn:disabled{opacity:.6;cursor:wait}
+
+/* Box de Discord, Status e Jogo */
+.dc-box{background:var(--bg2);border:1px solid var(--border);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:10px}
+.dc-at-wrap{position:relative;display:flex;align-items:center}
+.dc-at-prefix{position:absolute;left:12px;color:var(--m);font-family:'Geist Mono','JetBrains Mono',monospace;font-size:13px;pointer-events:none}
+.dc-at-wrap .cust-input{padding-left:26px}
+
+.st-pills{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+@media(max-width:460px){.st-pills{grid-template-columns:repeat(3,1fr)}}
+.st-pill{
+  display:flex;align-items:center;justify-content:center;gap:6px;
+  padding:8px 6px;border-radius:9px;border:1px solid var(--aim-ink-25);
+  background:var(--aim-ink-61);color:var(--aim-ink-62);font-size:12px;font-family:inherit;cursor:pointer;transition:.2s
+}
+.st-pill:hover,.st-pill.active{background:var(--aim-ink-38);border-color:var(--accent);color:var(--aim-ink-8)}
+.st-dot{width:8px;height:8px;border-radius:50%;flex:none}
+.st-dot.auto{background:linear-gradient(135deg,#23a55a,#5865f2)}
+.st-dot.online{background:#23a55a}
+.st-dot.idle{background:#f0b232}
+.st-dot.dnd{background:#f23f43}
+.st-dot.offline{background:#80848e}
+
+.badge-pills{display:flex;gap:6px;flex-wrap:wrap}
+.bd-pill{
+  display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:8px;
+  border:1px solid var(--aim-ink-25);background:var(--aim-ink-61);color:var(--aim-ink-62);
+  font-size:12px;font-family:inherit;cursor:pointer;transition:.2s
+}
+.bd-pill img{width:15px;height:15px}
+.bd-pill:hover,.bd-pill.active{background:var(--aim-ink-38);border-color:var(--accent);color:var(--aim-ink-8)}
+
+.act-fields{display:flex;flex-direction:column;gap:8px}
+.act-fields.hidden{display:none}
+.act-cover-row{display:flex;gap:8px;align-items:center}
+.act-cover-prev{width:38px;height:38px;border-radius:8px;object-fit:cover;background:var(--aim-ink-39);border:1px solid var(--border);flex:none}
+
+#cu-soc{display:grid;gap:6px}
+#cu-soc input{font-size:13px}
+.cust-btn{width:100%;padding:11px;border-radius:11px;border:none;cursor:pointer;font-family:inherit;font-size:13.5px;font-weight:700;transition:.2s;text-align:center;display:inline-block}
+.cust-btn.save{background:var(--aim-ink-8);color:var(--aim-ink-1)}.cust-btn.save:hover{background:var(--aim-ink-64)}
+.cust-btn.accent{background:var(--accent);color:#fff}.cust-btn.accent:hover{filter:brightness(1.1)}
+.cust-btn.ghost{background:transparent;border:1px solid var(--aim-ink-67);color:var(--m)}.cust-btn.ghost:hover{color:#fff;border-color:rgba(255,255,255,.35)}
+.cust-btn.warn{background:rgba(240,178,50,.12);border:1px solid rgba(240,178,50,.35);color:#f5c451}.cust-btn.warn:hover{background:rgba(240,178,50,.22)}
+.cust-btn.danger{background:rgba(242,63,67,.12);border:1px solid rgba(242,63,67,.35);color:#ff6b6e}.cust-btn.danger:hover{background:rgba(242,63,67,.22)}
+.cust-preview-nm{font-size:20px;font-weight:800;padding:12px 14px;border-radius:11px;background:var(--bg2);border:1px solid var(--border);min-height:50px;display:flex;align-items:center}
+
+/* Tabs & Team Manager list */
+.modal-tabs{display:flex;gap:6px;background:var(--bg2);padding:4px;border-radius:11px;border:1px solid var(--border)}
+.mtab-btn{flex:1;padding:8px 10px;border-radius:8px;border:0;background:transparent;color:var(--m);font-family:inherit;font-size:12.5px;font-weight:600;cursor:pointer;transition:.2s}
+.mtab-btn.active{background:var(--card);color:#fff}
+.tab-pane{display:none;flex-direction:column;gap:14px}
+.tab-pane.active{display:flex}
+
+.tm-list{display:flex;flex-direction:column;gap:8px}
+.tm-item{
+  display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:12px;
+  background:var(--bg2);border:1px solid var(--border)
+}
+.tm-item.is-hidden{opacity:.65;border-style:dashed}
+.tm-item img{width:38px;height:38px;border-radius:50%;object-fit:cover;background:var(--aim-ink-39);flex:none}
+.tm-info{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.tm-info b{font-size:13.5px;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tm-info span{font-size:11.5px;color:var(--m);font-family:'Geist Mono','JetBrains Mono',monospace;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tm-actions{display:flex;gap:5px;flex:none;flex-wrap:wrap;justify-content:flex-end}
+.tm-mini-btn{
+  padding:6px 9px;border-radius:8px;border:1px solid var(--aim-ink-25);background:var(--aim-ink-61);
+  color:var(--aim-ink-62);font-size:11.5px;font-family:inherit;font-weight:600;cursor:pointer;transition:.2s
+}
+.tm-mini-btn:hover{background:var(--aim-ink-38);color:#fff}
+.tm-mini-btn.hide{border-color:rgba(240,178,50,.35);color:#f5c451}
+.tm-mini-btn.show{border-color:rgba(35,165,90,.4);color:#4ade80}
+.tm-mini-btn.del{border-color:rgba(242,63,67,.35);color:#ff6b6e}
+.tm-mini-btn.del.confirming{background:#f23f43;color:#fff;border-color:#f23f43}
+
+footer{position:relative;z-index:5;text-align:center;padding:40px 0 34px;color:var(--aim-ink-35);font-size:12px;letter-spacing:.05em}
+footer b{color:var(--aim-ink-8);font-weight:600}
+.admin-lock-btn{background:none;border:0;color:var(--aim-ink-35);cursor:pointer;font-size:12px;padding:2px 6px;opacity:.45;transition:opacity .2s,color .2s;vertical-align:middle}
+.admin-lock-btn:hover{opacity:1;color:var(--aim-ink-8)}
+body.admin-unlocked .admin-lock-btn{color:var(--green);opacity:.9}
+#toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,16px);z-index:60;padding:10px 18px;border-radius:99px;background:var(--aim-ink-66);border:1px solid var(--border);font-size:13px;opacity:0;pointer-events:none;transition:.3s;max-width:calc(100% - 32px);text-align:center}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<div id="bgimg"></div>
+<video id="bgmedia" muted autoplay loop playsinline webkit-playsinline preload="auto"></video>
+<div id="dim"></div>
+<div class="vignette"></div>
+
+<!-- ══ INTRO ══ -->
+<section id="intro" tabindex="0" role="button" aria-label="Entrar no site">
+  <div id="aim-big" aria-hidden="true"></div>
+
+  <div class="intro-bar">
+    <div class="logo-wrap">
+      <div class="logo text-logo" id="intro-logo">AIM</div>
+      <b id="intro-bar-name">aim</b>
+    </div>
+    <span class="sp"></span>
+    <a class="lock dc-link" id="intro-dc-link" href="https://discord.com" target="_blank" rel="noopener" onclick="event.stopPropagation()"><span>discord</span></a>
+  </div>
+
+  <div id="intro-center">
+    <div class="enter" id="entrance-sub">clique em qualquer lugar para entrar</div>
+  </div>
+</section>
+
+<!-- ══ TOPBAR ══ -->
+<div id="topbar">
+  <div class="topbar-logo text" id="topbar-logo" title="Duplo clique para acesso admin">AIM</div>
+  <b id="topbar-title">AIM</b>
+  <span class="online-badge"><span class="odot"></span><span id="onl">0</span><span class="t">&nbsp;online</span></span>
+  <span class="sp"></span>
+  <button type="button" class="inv admin-pill-top admin-only" id="open-team-mgr-btn">Gerenciar Time</button>
+  <button type="button" class="inv admin-pill-top admin-only" id="open-site-cfg-btn">Site &amp; JSON</button>
+  <a class="inv" id="invite" href="https://discord.com" target="_blank" rel="noopener"><span id="invt">discord</span></a>
+</div>
+
+<!-- ══ MAIN ══ -->
+<div id="main">
+  <section class="hero" id="hero">
+    <div class="hwrap">
+      <div class="hl">
+        <div class="sicon text-icon" id="sicon">AIM</div>
+        <h1 id="hero-title">AIM</h1>
+      </div>
+      <p class="htag" id="htag">COLETIVO • COMUNIDADE • MEMBROS</p>
+    </div>
+    <button class="cue" id="cue" aria-label="Ver perfis"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button>
+  </section>
+
+  <main class="stage" id="cards-stage">
+    <div class="stage-head">
+      <div><small><i></i>Membros</small><h2>TEAM</h2></div>
+      <div class="sh-right">
+        <button type="button" class="sh-count sh-action-btn primary admin-only" id="add-member-btn">+ Adicionar Membro</button>
+        <button type="button" class="sh-count sh-action-btn admin-only" id="stage-hidden-btn" style="display:none">Ocultos (<b id="sh-hidden-count">0</b>)</button>
+        <span class="sh-count sh-views" title="Visualizações" aria-label="Visualizações">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
+          <b id="sh-views">0</b>
+        </span>
+        <span class="sh-count"><b id="sh-on">0</b> online agora</span>
+      </div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </main>
+
+  <footer>
+    <b id="footer-title">AIM</b>&nbsp;·&nbsp;<span id="tag">COLETIVO • COMUNIDADE • MEMBROS</span>&nbsp;·&nbsp;
+    <button type="button" class="admin-lock-btn" id="admin-lock-btn" title="Acesso de edição">🔒</button>
+  </footer>
+</div>
+
+<audio id="aud" loop></audio>
+<div id="toast" role="status"></div>
+
+<!-- Auth modal -->
+<div class="modal-overlay" id="auth-overlay">
+  <div class="cust-modal auth-modal" id="auth-modal-box">
+    <h2>
+      <span>🔒</span>
+      Acesso restrito
+      <button class="cust-close" id="auth-close"><svg viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+    </h2>
+    <div class="cust-section">
+      <div class="cust-label">Digite a senha de edição</div>
+      <input class="cust-input auth-input" type="password" id="auth-pass" inputmode="numeric" maxlength="12" placeholder="••••••" autocomplete="off">
+    </div>
+    <button class="cust-btn save" id="auth-submit" type="button">Desbloquear</button>
+  </div>
+</div>
+
+<!-- Team Manager & Site JSON modal -->
+<div class="modal-overlay" id="admin-mgr-overlay">
+  <div class="cust-modal">
+    <h2>
+      <span>⚙️</span>
+      Administração
+      <button class="cust-close" id="mgr-close"><svg viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+    </h2>
+
+    <div class="modal-tabs">
+      <button type="button" class="mtab-btn active" data-tab="team">Membros do Time</button>
+      <button type="button" class="mtab-btn" data-tab="site">Configurações do Site</button>
+      <button type="button" class="mtab-btn" data-tab="json">JSON (dados.json)</button>
+    </div>
+
+    <!-- ABA 1: GERENCIAR MEMBROS -->
+    <div class="tab-pane active" id="pane-team">
+      <button type="button" class="cust-btn accent" id="mgr-add-btn">+ Adicionar Novo Membro ao Time</button>
+
+      <div class="cust-section">
+        <div class="cust-label">Ativos no time (<span id="mgr-active-count">0</span>)</div>
+        <div class="tm-list" id="mgr-active-list"></div>
+      </div>
+
+      <div class="cust-section" id="mgr-hidden-wrap">
+        <div class="cust-label">Removidos da exibição — dados preservados (<span id="mgr-hidden-count">0</span>)</div>
+        <div class="tm-list" id="mgr-hidden-list"></div>
+      </div>
+    </div>
+
+    <!-- ABA 2: CONFIGURAÇÕES GLOBAIS DO JSON -->
+    <div class="tab-pane" id="pane-site">
+      <div class="cu-row">
+        <div class="cust-section" style="flex:1">
+          <div class="cust-label">Título do Site (siteTitle)</div>
+          <input class="cust-input" id="cfg-siteTitle">
+        </div>
+        <div class="cust-section" style="flex:1">
+          <div class="cust-label">Texto Entrada (entranceText)</div>
+          <input class="cust-input" id="cfg-entranceText">
+        </div>
+      </div>
+      <div class="cust-section">
+        <div class="cust-label">Subtítulo Entrada (entranceSub)</div>
+        <input class="cust-input" id="cfg-entranceSub">
+      </div>
+      <div class="cu-row">
+        <div class="cust-section" style="flex:1">
+          <div class="cust-label">Título Hero (heroTitle)</div>
+          <input class="cust-input" id="cfg-heroTitle">
+        </div>
+        <div class="cust-section" style="width:90px">
+          <div class="cust-label">Cor (accent)</div>
+          <input class="cust-input" type="color" id="cfg-accentColor" style="width:100%">
+        </div>
+      </div>
+      <div class="cust-section">
+        <div class="cust-label">Subtítulo Hero (heroSubtitle)</div>
+        <input class="cust-input" id="cfg-heroSubtitle">
+      </div>
+      <div class="cust-section">
+        <div class="cust-label">Fundo URL (bgUrl — imagem ou .mp4)</div>
+        <input class="cust-input" id="cfg-bgUrl" placeholder="https://...">
+      </div>
+      <div class="cu-row">
+        <div class="cust-section" style="flex:1">
+          <div class="cust-label">Blur Fundo (px)</div>
+          <input class="cust-input" type="number" id="cfg-bgBlur" min="0" max="30">
+        </div>
+        <div class="cust-section" style="flex:1">
+          <div class="cust-label">Escurecimento (0–100%)</div>
+          <input class="cust-input" type="number" id="cfg-bgDim" min="0" max="100">
+        </div>
+      </div>
+      <div class="cust-section">
+        <div class="cust-label">Música URL (musicUrl — .mp3)</div>
+        <input class="cust-input" id="cfg-musicUrl" placeholder="https://...">
+      </div>
+      <button type="button" class="cust-btn save" id="cfg-save-btn">Salvar na Hospedagem</button>
+    </div>
+
+    <!-- ABA 3: IMPORTAR / EXPORTAR / APLICAR JSON SEM PHP -->
+    <div class="tab-pane" id="pane-json">
+      <div class="cust-section">
+        <div class="cust-label">Salvamento Online sem PHP (JSONBin.io — Opcional)</div>
+        <div class="dc-box">
+          <div class="cu-row">
+            <input class="cust-input mono" id="cfg-jsonbin-id" placeholder="Bin ID (ex: 674a1b2c...)">
+            <input class="cust-input mono" type="password" id="cfg-jsonbin-key" placeholder="X-Master-Key ($2a$10$...)">
+          </div>
+          <button type="button" class="pic-btn" id="cfg-jsonbin-save">Conectar Nuvem JSON</button>
+        </div>
+      </div>
+      <div class="cust-section">
+        <div class="cust-label">Conteúdo de dados.json</div>
+        <textarea class="cust-input mono" id="json-editor" spellcheck="false"></textarea>
+      </div>
+      <div class="cu-row">
+        <button type="button" class="cust-btn ghost" id="json-copy-btn">Copiar JSON</button>
+        <button type="button" class="cust-btn save" id="json-apply-btn">Aplicar JSON</button>
+      </div>
+      <div class="cu-row">
+        <button type="button" class="cust-btn accent" id="json-download-btn">Baixar dados.json</button>
+        <label class="cust-btn ghost" style="cursor:pointer">Importar .json<input type="file" id="json-import-file" accept=".json,application/json" hidden></label>
+      </div>
+      <button type="button" class="cust-btn danger" id="json-reset-all-btn">Restaurar dados.json inicial</button>
+    </div>
+  </div>
+</div>
+
+<!-- Customize individual card modal -->
+<div class="modal-overlay" id="customize-overlay">
+  <div class="cust-modal">
+    <h2>
+      <span>✏️</span>
+      Editar Membro
+      <small id="cust-who"></small>
+      <button class="cust-close" id="cust-close"><svg viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+    </h2>
+
+    <div class="cust-section">
+      <div class="cust-label">Preview do nome</div>
+      <div class="cust-preview-nm" id="cust-preview">seu nome</div>
+    </div>
+
+    <!-- 1. Discord ID e @ -->
+    <div class="cust-section">
+      <div class="cust-label">Discord (ID e @ do usuário)</div>
+      <div class="dc-box">
+        <div class="cu-row">
+          <input class="cust-input mono" id="cu-dc-id" inputmode="numeric" placeholder="discordId (ex: 774824712303280150)">
+          <button class="pic-btn" id="cu-dc-sync" type="button" title="Puxar dados do Discord pelo ID">Sincronizar</button>
+        </div>
+        <div class="dc-at-wrap">
+          <span class="dc-at-prefix">@</span>
+          <input class="cust-input mono" id="cu-dc-user" maxlength="32" placeholder="usuario_discord">
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. Status -->
+    <div class="cust-section">
+      <div class="cust-label">Status de atividade</div>
+      <div class="st-pills" id="cu-st-pills">
+        <button type="button" class="st-pill active" data-st="auto"><i class="st-dot auto"></i>Auto</button>
+        <button type="button" class="st-pill" data-st="online"><i class="st-dot online"></i>Online</button>
+        <button type="button" class="st-pill" data-st="idle"><i class="st-dot idle"></i>Ausente</button>
+        <button type="button" class="st-pill" data-st="dnd"><i class="st-dot dnd"></i>Ocupado</button>
+        <button type="button" class="st-pill" data-st="offline"><i class="st-dot offline"></i>Offline</button>
+      </div>
+    </div>
+
+    <!-- 3. Atividade -->
+    <div class="cust-section">
+      <div class="cust-label">O que está jogando / fazendo</div>
+      <div class="dc-box">
+        <select class="cust-input" id="cu-act-mode">
+          <option value="manual">Manual (personalizado)</option>
+          <option value="auto">Automático (ao vivo do Discord)</option>
+          <option value="none">Nenhum (mostrar só o status)</option>
+        </select>
+
+        <div class="act-fields" id="cu-act-fields">
+          <div class="cu-row">
+            <select class="cust-input" id="cu-act-prefix" style="max-width:165px">
+              <option value="Jogando">Jogando</option>
+              <option value="Ouvindo">Ouvindo</option>
+              <option value="Assistindo">Assistindo</option>
+              <option value="Transmitindo">Transmitindo</option>
+              <option value="Competindo em">Competindo em</option>
+              <option value="">Status livre</option>
+            </select>
+            <input class="cust-input" id="cu-act-name" maxlength="60" placeholder="Nome do jogo (ex: VALORANT)">
+          </div>
+          <input class="cust-input" id="cu-act-details" maxlength="80" placeholder="Detalhes (ex: Competitive · Ascent)">
+          <div class="act-cover-row">
+            <img class="act-cover-prev" id="cu-act-img-prev" alt="">
+            <input class="cust-input" id="cu-act-img" placeholder="Capa/ícone do jogo (URL https://...)">
+            <label class="pic-btn" title="Enviar imagem">Img<input type="file" id="cu-act-file" accept="image/*" hidden></label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4. Insígnias -->
+    <div class="cust-section">
+      <div class="cust-label">Insígnias</div>
+      <div class="badge-pills" id="cu-badges"></div>
+    </div>
+
+    <!-- 5. Avatar -->
+    <div class="cust-section">
+      <div class="cust-label">Avatar</div>
+      <div class="cu-pic">
+        <img id="cu-pic-prev" alt="Prévia da foto">
+        <div class="cu-pic-btns">
+          <label class="pic-btn">Enviar foto<input type="file" id="cu-pic-file" accept="image/*" hidden></label>
+          <button class="pic-btn" id="cu-pic-clear" type="button">Limpar foto</button>
+        </div>
+      </div>
+      <input class="cust-input" id="cu-pic-url" placeholder="ou cole um link https://... (.png .jpg .gif)">
+    </div>
+
+    <!-- 6. Nome, Cargo e Bio -->
+    <div class="cust-section"><div class="cust-label">Nome (name)</div><input class="cust-input" id="cu-name" maxlength="32"></div>
+    <div class="cust-section"><div class="cust-label">Cargo / Tag (role)</div><input class="cust-input" id="cu-role" maxlength="40" placeholder="Ex: Owner • Dev"></div>
+    <div class="cust-section"><div class="cust-label">Bio (bio)</div><input class="cust-input" id="cu-bio" maxlength="160" placeholder="Construindo projetos e comunidades."></div>
+
+    <!-- 7. Estilo do card -->
+    <div class="cust-section">
+      <div class="cust-label">Fonte do nome</div>
+      <div class="font-presets" id="font-presets">
+        <button class="fp-btn active" data-font="Inter">Inter</button>
+        <button class="fp-btn" data-font="'JetBrains Mono'">Mono</button>
+        <button class="fp-btn" data-font="Georgia">Georgia</button>
+        <button class="fp-btn" data-font="'Arial Black'">Bold</button>
+        <button class="fp-btn" data-font="'Courier New'">Courier</button>
+        <button class="fp-btn" data-font="Impact">Impact</button>
+      </div>
+    </div>
+
+    <div class="cu-row">
+      <div class="cust-section" style="flex:1">
+        <div class="cust-label">Tamanho (px)</div>
+        <input class="cust-input" type="number" id="cust-size" value="22" min="12" max="48">
+      </div>
+      <div class="cust-section" style="flex:1">
+        <div class="cust-label">Espaçamento</div>
+        <input class="cust-input" type="number" id="cust-spacing" value="0" min="-0.1" max="0.3" step="0.01">
+      </div>
+    </div>
+
+    <div class="cust-section"><div class="cust-label">Cor do nome (cor 1 / cor 2)</div>
+      <div class="cu-row"><input class="cust-input" type="color" id="cu-c1" value="#ffffff"><input class="cust-input" type="color" id="cu-c2" value="#c0c0c0"><label style="font-size:12px;color:var(--m);display:flex;gap:6px;align-items:center"><input type="checkbox" id="cu-g">degradê</label></div></div>
+    <div class="cust-section"><div class="cust-label">Borda e brilho do card</div>
+      <div class="cu-row"><input class="cust-input" type="color" id="cu-b" value="#ffffff"><input class="cust-input" type="color" id="cu-gc" value="#8b5cf6"><input class="cust-input" type="range" id="cu-gl" min="0" max="60" value="0"></div></div>
+    <div class="cust-section"><div class="cust-label">Detalhe decorativo</div>
+      <select class="cust-input" id="cu-deco"><option value="">nenhum</option><option>✦</option><option>♛</option><option>☾</option><option>⚡</option><option>❖</option></select></div>
+
+    <!-- 8. Redes sociais -->
+    <div class="cust-section"><div class="cust-label">Redes sociais (socials)</div><div id="cu-soc"></div></div>
+
+    <button class="cust-btn save" id="cust-save">Salvar Alterações</button>
+    <div class="cu-row">
+      <button class="cust-btn warn" id="cust-toggle-hide" type="button">Ocultar do time (sem apagar)</button>
+      <button class="cust-btn danger" id="cust-delete-btn" type="button">Apagar membro</button>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ══ PROTEÇÃO CONTRA INSPEÇÃO E CÓDIGO-FONTE ══ */
+(function initSourceGuard() {
+  const isEditable = (el) => el && (el.tagName === "INPUT" || el.tagName === "TEXTAREA" || el.tagName === "SELECT" || el.isContentEditable);
+
+  document.addEventListener("contextmenu", (e) => {
+    if (!isEditable(e.target)) e.preventDefault();
+  });
+
+  document.addEventListener("dragstart", (e) => {
+    if (!isEditable(e.target)) e.preventDefault();
+  });
+
+  document.addEventListener("keydown", (e) => {
+    const k = (e.key || "").toUpperCase();
+    const ctrl = e.ctrlKey || e.metaKey;
+    if (
+      k === "F12" ||
+      (ctrl && e.shiftKey && ["I", "J", "C", "K"].includes(k)) ||
+      (ctrl && ["U", "S", "P"].includes(k)) ||
+      (e.metaKey && e.altKey && ["I", "J", "C", "U"].includes(k))
+    ) {
+      e.preventDefault();
+      e.stopPropagation();
+      return false;
+    }
+  }, true);
+
+  let locked = false;
+  function lockPage() {
+    if (locked) return;
+    locked = true;
+    document.documentElement.innerHTML = "<head><title>Protegido</title><style>body{margin:0;background:#000;color:#fff;font-family:sans-serif;display:grid;place-items:center;height:100vh;letter-spacing:.15em;font-size:12px;text-transform:uppercase}</style></head><body>Acesso protegido</body>";
+  }
+
+  setInterval(() => {
+    if (locked) return;
+    if (window.innerWidth > 768) {
+      const wDiff = window.outerWidth - window.innerWidth;
+      const hDiff = window.outerHeight - window.innerHeight;
+      if (wDiff > 210 || hDiff > 210) {
+        lockPage();
+        return;
+      }
+    }
+    const t0 = performance.now();
+    (function () {}).constructor("debugger")();
+    if (performance.now() - t0 > 130) {
+      lockPage();
+    }
+  }, 1500);
+
+  try {
+    const noop = () => {};
+    ["log", "warn", "info", "debug", "dir", "table"].forEach(m => { console[m] = noop; });
+  } catch (_) {}
+})();
+
+const DEFAULT_AVATAR = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cdefs%3E%3CradialGradient id='g' cx='50%25' cy='35%25' r='70%25'%3E%3Cstop offset='0%25' stop-color='%232c2c30'/%3E%3Cstop offset='100%25' stop-color='%23111113'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='120' height='120' fill='url(%23g)'/%3E%3Ccircle cx='60' cy='46' r='20' fill='%2355555e'/%3E%3Cpath d='M24 106c4-22 20-32 36-32s32 10 36 32' fill='%2355555e'/%3E%3C/svg%3E";
+const DEFAULT_GAME_ICON = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231b1b1f'/%3E%3Cpath d='M22 24h20a6 6 0 0 1 6 6v6a6 6 0 0 1-6 6h-3l-4-4h-6l-4 4h-3a6 6 0 0 1-6-6v-6a6 6 0 0 1 6-6zm3 5v6m-3-3h6m12-1h.01m3 3h.01' stroke='%23777' stroke-width='2.5' stroke-linecap='round' fill='none'/%3E%3C/svg%3E";
+
+const _PK = [106, 106, 106, 106, 106, 106];
+function checkAdminPass(raw) {
+  const s = String(raw || "");
+  if (s.length !== _PK.length) return false;
+  for (let i = 0; i < _PK.length; i++) {
+    if ((s.charCodeAt(i) ^ 90) !== _PK[i]) return false;
+  }
+  return true;
+}
+
+const AUTH_SESSION_KEY = "aim_admin_unlocked_v1";
+const DATA_FILE_URL = "./dados.json";
+const LOCAL_CACHE_KEY = "aim_site_json_cache_v1";
+const JSONBIN_ID_KEY = "aim_jsonbin_id_v1";
+const JSONBIN_KEY_KEY = "aim_jsonbin_key_v1";
+
+let isAdmin = sessionStorage.getItem(AUTH_SESSION_KEY) === "1";
+
+const DEFAULT_JSON = {
+  siteTitle: "AIM",
+  entranceText: "AIM",
+  entranceSub: "clique em qualquer lugar para entrar",
+  heroTitle: "AIM",
+  heroSubtitle: "COLETIVO • COMUNIDADE • MEMBROS",
+  accentColor: "#8b5cf6",
+  bgUrl: "",
+  bgBlur: 6,
+  bgDim: 68,
+  musicUrl: "",
+  jsonBinId: "",
+  profiles: [
+    {
+      id: "usr_1",
+      name: "Fundador",
+      role: "Owner • Dev",
+      discordId: "",
+      avatar: "",
+      bio: "Construindo projetos e comunidades.",
+      socials: {
+        discord: "https://discord.com",
+        instagram: "",
+        github: "",
+        tiktok: "",
+        youtube: "",
+        website: ""
+      }
+    },
+    {
+      id: "usr_2",
+      name: "Membro 02",
+      role: "Staff • Design",
+      discordId: "",
+      avatar: "",
+      bio: "Direção visual e interfaces.",
+      socials: {
+        discord: "",
+        instagram: "",
+        github: "",
+        tiktok: "",
+        youtube: "",
+        website: ""
+      }
+    }
+  ]
+};
+
+function cloneObj(o) {
+  return JSON.parse(JSON.stringify(o));
+}
+
+function normalizeState(parsed) {
+  return {
+    ...cloneObj(DEFAULT_JSON),
+    ...(parsed && typeof parsed === "object" ? parsed : {}),
+    profiles: Array.isArray(parsed?.profiles) ? parsed.profiles : cloneObj(DEFAULT_JSON.profiles)
+  };
+}
+
+let appData = cloneObj(DEFAULT_JSON);
+let liveDiscordCache = {};
+let editingProfileId = null;
+
+function getJsonBinConfig() {
+  const binId = (appData.jsonBinId || localStorage.getItem(JSONBIN_ID_KEY) || "").trim();
+  const masterKey = (localStorage.getItem(JSONBIN_KEY_KEY) || "").trim();
+  return { binId, masterKey };
+}
+
+/* Carrega JSON sem depender de PHP: 1) JSONBin na nuvem, 2) dados.json estático, 3) cache local */
+async function loadRemoteJson() {
+  let localFileData = null;
+  try {
+    const res = await fetch(`${DATA_FILE_URL}?t=${Date.now()}`, { cache: "no-store" });
+    if (res.ok) {
+      const externalJson = await res.json();
+      if (externalJson && typeof externalJson === "object" && Array.isArray(externalJson.profiles)) {
+        localFileData = normalizeState(externalJson);
+        appData = localFileData;
+      }
+    }
+  } catch (_) {}
+
+  const { binId } = getJsonBinConfig();
+  if (binId) {
+    try {
+      const binRes = await fetch(`https://api.jsonbin.io/v3/b/${encodeURIComponent(binId)}/latest`, { cache: "no-store" });
+      if (binRes.ok) {
+        const binPayload = await binRes.json();
+        const record = binPayload?.record || binPayload;
+        if (record && typeof record === "object" && Array.isArray(record.profiles)) {
+          appData = normalizeState({ ...record, jsonBinId: binId });
+          return true;
+        }
+      }
+    } catch (_) {}
+  }
+
+  if (localFileData) return true;
+
+  try {
+    const cached = localStorage.getItem(LOCAL_CACHE_KEY);
+    if (cached) {
+      const parsedCache = JSON.parse(cached);
+      if (parsedCache && Array.isArray(parsedCache.profiles)) {
+        appData = normalizeState(parsedCache);
+        return true;
+      }
+    }
+  } catch (_) {}
+
+  return false;
+}
+
+/* Salva em JSON sem PHP (via JSONBin API na nuvem + cache local + pronto para exportar dados.json) */
+async function saveState() {
+  const editor = document.getElementById("json-editor");
+  if (editor) editor.value = JSON.stringify(appData, null, 4);
+
+  try {
+    localStorage.setItem(LOCAL_CACHE_KEY, JSON.stringify(appData));
+  } catch (_) {}
+
+  const { binId, masterKey } = getJsonBinConfig();
+  if (binId && masterKey) {
+    try {
+      const res = await fetch(`https://api.jsonbin.io/v3/b/${encodeURIComponent(binId)}`, {
+        method: "PUT",
+        headers: {
+          "Content-Type": "application/json",
+          "X-Master-Key": masterKey
+        },
+        body: JSON.stringify(appData)
+      });
+      if (!res.ok) {
+        toast("Erro ao salvar na nuvem JSONBin. Verifique Bin ID e Key.");
+        return false;
+      }
+      return true;
+    } catch (_) {
+      toast("Falha de conexão ao salvar JSON na nuvem.");
+      return false;
+    }
+  }
+
+  toast("Salvo localmente! Conecte o JSONBin ou baixe dados.json.");
+  return false;
+}
+
+/* Comprime imagens enviadas por arquivo (exceto GIF animado) */
+function compressImageFile(file, maxSide = 256, quality = 0.84) {
+  return new Promise((resolve) => {
+    const reader = new FileReader();
+    reader.onerror = () => resolve("");
+    reader.onload = () => {
+      const dataUrl = reader.result;
+      if (file.type === "image/gif") {
+        resolve(dataUrl);
+        return;
+      }
+      const img = new Image();
+      img.onerror = () => resolve(dataUrl);
+      img.onload = () => {
+        const scale = Math.min(1, maxSide / Math.max(img.width || maxSide, img.height || maxSide));
+        const w = Math.max(1, Math.round(img.width * scale));
+        const h = Math.max(1, Math.round(img.height * scale));
+        const canvas = document.createElement("canvas");
+        canvas.width = w;
+        canvas.height = h;
+        const ctx = canvas.getContext("2d");
+        ctx.drawImage(img, 0, 0, w, h);
+        const outType = file.type === "image/png" ? "image/png" : "image/webp";
+        resolve(canvas.toDataURL(outType, quality));
+      };
+      img.src = dataUrl;
+    };
+    reader.readAsDataURL(file);
+  });
+}
+
+const DISCORD_BADGES = {
+  nitro: {
+    label: "Nitro",
+    icon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23ff73fa' d='M12 2L4 7v10l8 5 8-5V7l-8-5zm0 3.2L17.2 8.5 12 11.8 6.8 8.5 12 5.2z'/%3E%3C/svg%3E"
+  },
+  boost: {
+    label: "Booster",
+    icon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23f47fff' d='M12 2l5.5 7.5L15 22H9L6.5 9.5 12 2zm0 4.5L9.5 10l1.5 8h2l1.5-8L12 6.5z'/%3E%3C/svg%3E"
+  },
+  dev: {
+    label: "Dev",
+    icon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='2' y='4' width='20' height='16' rx='4' fill='%2323a55a'/%3E%3Cpath d='M9 9l-3 3 3 3m6-6l3 3-3 3' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E"
+  },
+  hypesquad: {
+    label: "HypeSquad",
+    icon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23f0b232' d='M12 2l2.9 6.2L22 9.2l-5 4.9 1.2 6.9L12 17.8 5.8 21 7 14.1 2 9.2l7.1-1L12 2z'/%3E%3C/svg%3E"
+  },
+  verified: {
+    label: "Verificado",
+    icon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='10' fill='%235865f2'/%3E%3Cpath d='M8 12.2l2.7 2.8 5.3-5.6' stroke='%23fff' stroke-width='2.3' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E"
+  }
+};
+
+const SOCIAL_ICONS = {
+  discord: {
+    cls: "s-discord",
+    label: "Discord",
+    svg: `<svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.2.5a18.2 18.2 0 0 0-6.4 0L8.6 3a19.8 19.8 0 0 0-4.9 1.4C.6 9-.2 13.5.2 18a20 20 0 0 0 6 3l1.3-2.1a12.8 12.8 0 0 1-2-.9l.5-.4a14.2 14.2 0 0 0 12 0l.5.4c-.6.4-1.3.7-2 .9l1.3 2.1a20 20 0 0 0 6-3c.5-5.2-.8-9.7-3.5-13.6zM8.5 15.3c-1.2 0-2.1-1.1-2.1-2.4s.9-2.4 2.1-2.4 2.2 1.1 2.1 2.4c0 1.3-.9 2.4-2.1 2.4zm7 0c-1.2 0-2.1-1.1-2.1-2.4s.9-2.4 2.1-2.4 2.2 1.1 2.1 2.4c0 1.3-.9 2.4-2.1 2.4z"/></svg>`
+  },
+  instagram: {
+    cls: "s-instagram",
+    label: "Instagram",
+    svg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>`
+  },
+  github: {
+    cls: "s-github",
+    label: "GitHub",
+    svg: `<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8 0 3.2.9.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1.1.9 2.2v3.3c0 .3.1.7.8.6A12 12 0 0 0 12 .3"/></svg>`
+  },
+  tiktok: {
+    cls: "s-tiktok",
+    label: "TikTok",
+    svg: `<svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>`
+  },
+  youtube: {
+    cls: "s-youtube",
+    label: "YouTube",
+    svg: `<svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>`
+  },
+  website: {
+    cls: "s-website",
+    label: "Website",
+    svg: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>`
+  }
+};
+
+const DISCORD_SVG = SOCIAL_ICONS.discord.svg;
+
+function cleanUsername(val) {
+  return String(val || "").replace(/^@+/, "").trim();
+}
+
+function escapeHtml(str) {
+  return String(str || "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function toast(msg) {
+  const el = document.getElementById("toast");
+  el.textContent = msg;
+  el.classList.add("show");
+  clearTimeout(el._t);
+  el._t = setTimeout(() => el.classList.remove("show"), 2600);
+}
+
+/* ══ MEDIÇÃO AUTOMÁTICA DO TEXTO GIGANTE DA INTRO ══ */
+const _measureCanvas = document.createElement("canvas");
+const _measureCtx = _measureCanvas.getContext("2d");
+
+function buildEntranceMask(rawText) {
+  const displayStr = (String(rawText || "AIM").trim() || "AIM").toUpperCase();
+  const baseFontSize = 340;
+  const svgH = 333;
+
+  _measureCtx.font = `800 ${baseFontSize}px "Helvetica Neue", Arial, sans-serif`;
+  const metrics = _measureCtx.measureText(displayStr);
+  const measuredW = metrics.width || (displayStr.length * 220);
+
+  const svgW = Math.max(1200, Math.ceil(measuredW * 1.08));
+  const ratio = svgW / svgH;
+  const centerX = Math.round(svgW / 2);
+
+  const xmlSafeText = displayStr
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&apos;");
+
+  const svgMarkup = `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 ${svgW} ${svgH}'><text x='${centerX}' y='282' text-anchor='middle' font-family='Helvetica Neue,Arial,sans-serif' font-weight='800' font-size='${baseFontSize}' letter-spacing='-4'>${xmlSafeText}</text></svg>`;
+  const maskUrl = `url("data:image/svg+xml,${encodeURIComponent(svgMarkup)}")`;
+
+  const aimBig = document.getElementById("aim-big");
+  aimBig.style.setProperty("--ratio", ratio.toFixed(4));
+  aimBig.style.setProperty("--aim-mask", maskUrl);
+}
+
+/* ══ APLICA CONFIGURAÇÕES GLOBAIS DO JSON ══ */
+function applySiteSettings() {
+  const title = appData.siteTitle || "AIM";
+  const entText = appData.entranceText || title;
+  const entSub = appData.entranceSub || "clique em qualquer lugar para entrar";
+  const heroTitle = appData.heroTitle || title;
+  const heroSub = appData.heroSubtitle || "";
+  const accent = appData.accentColor || "#8b5cf6";
+
+  document.title = title;
+  document.documentElement.style.setProperty("--accent", accent);
+
+  document.getElementById("intro-logo").textContent = title.slice(0, 3).toUpperCase();
+  document.getElementById("intro-bar-name").textContent = title.toLowerCase();
+  document.getElementById("entrance-sub").textContent = entSub;
+
+  buildEntranceMask(entText);
+
+  document.getElementById("topbar-logo").textContent = title.slice(0, 3).toUpperCase();
+  document.getElementById("topbar-title").textContent = title;
+  document.getElementById("sicon").textContent = title.slice(0, 3).toUpperCase();
+  document.getElementById("hero-title").textContent = heroTitle;
+  document.getElementById("htag").textContent = heroSub;
+  document.getElementById("footer-title").textContent = title;
+  document.getElementById("tag").textContent = heroSub;
+
+  const firstDc = (appData.profiles || []).find(p => !p.hidden && p.socials?.discord)?.socials?.discord || "https://discord.com";
+  document.getElementById("invite").href = firstDc;
+  document.getElementById("intro-dc-link").href = firstDc;
+
+  const bgimg = document.getElementById("bgimg");
+  const bgmedia = document.getElementById("bgmedia");
+  const dimEl = document.getElementById("dim");
+  const bgUrl = (appData.bgUrl || "").trim();
+  const blurPx = Number(appData.bgBlur) || 0;
+  const rawDim = appData.bgDim !== undefined ? Number(appData.bgDim) : 68;
+  const dimOpacity = rawDim > 1 ? Math.min(1, Math.max(0, rawDim / 100)) : Math.min(1, Math.max(0, rawDim));
+
+  dimEl.style.background = `rgba(0,0,0,${dimOpacity})`;
+
+  if (!bgUrl) {
+    bgimg.style.display = "none";
+    bgmedia.style.display = "none";
+    bgmedia.removeAttribute("src");
+  } else {
+    const isVideo = /\.(mp4|webm|ogg)(\?|$)/i.test(bgUrl);
+    if (isVideo) {
+      bgimg.style.display = "none";
+      bgmedia.src = bgUrl;
+      bgmedia.style.display = "block";
+      bgmedia.style.filter = `blur(${blurPx}px)`;
+      bgmedia.play().catch(() => {});
+    } else {
+      bgmedia.style.display = "none";
+      bgimg.style.backgroundImage = `url("${bgUrl}")`;
+      bgimg.style.display = "block";
+      bgimg.style.filter = `blur(${blurPx}px)`;
+    }
+  }
+}
+
+/* ══ DISCORD FETCH ══ */
+function mapDiscordFlagsToBadges(flags = 0, rawBadgeNames = []) {
+  const out = new Set();
+  const f = Number(flags) || 0;
+  if ((f & (1 << 6)) || (f & (1 << 7)) || (f & (1 << 8))) out.add("hypesquad");
+  if ((f & (1 << 17)) || (f & (1 << 22))) out.add("dev");
+  if ((f & (1 << 1)) || (f & (1 << 2)) || (f & (1 << 18))) out.add("verified");
+
+  if (Array.isArray(rawBadgeNames)) {
+    for (const b of rawBadgeNames) {
+      const s = String(b).toUpperCase();
+      if (s.includes("HYPESQUAD")) out.add("hypesquad");
+      if (s.includes("DEVELOPER") || s.includes("DEV")) out.add("dev");
+      if (s.includes("PARTNER") || s.includes("STAFF") || s.includes("VERIFIED")) out.add("verified");
+      if (s.includes("NITRO")) out.add("nitro");
+      if (s.includes("BOOST")) out.add("boost");
+    }
+  }
+  return [...out];
+}
+
+function getDefaultDiscordAvatar(userId) {
+  try {
+    const idx = Number((BigInt(userId) >> 22n) % 6n);
+    return `https://cdn.discordapp.com/embed/avatars/${idx}.png`;
+  } catch (_) {
+    return "https://cdn.discordapp.com/embed/avatars/0.png";
+  }
+}
+
+function resolveDiscordAsset(appId, rawAsset) {
+  if (!rawAsset) return "";
+  if (rawAsset.startsWith("mp:external/")) {
+    return "https://media.discordapp.net/external/" + rawAsset.slice("mp:external/".length);
+  }
+  if (rawAsset.startsWith("spotify:")) {
+    return "https://i.scdn.co/image/" + rawAsset.slice("spotify:".length);
+  }
+  if (appId) {
+    return `https://cdn.discordapp.com/app-assets/${appId}/${rawAsset}.png`;
+  }
+  return "";
+}
+
+async function fetchFromLanyard(cleanId) {
+  const res = await fetch(`https://api.lanyard.rest/v1/users/${cleanId}`);
+  if (!res.ok) return null;
+  const json = await res.json();
+  if (!json.success || !json.data || !json.data.discord_user) return null;
+
+  const d = json.data;
+  const u = d.discord_user;
+  let avatarUrl = "";
+  if (u.avatar) {
+    const ext = u.avatar.startsWith("a_") ? "gif" : "png";
+    avatarUrl = `https://cdn.discordapp.com/avatars/${u.id}/${u.avatar}.${ext}?size=256`;
+  } else {
+    avatarUrl = getDefaultDiscordAvatar(u.id);
+  }
+
+  let activity = null;
+  if (d.listening_to_spotify && d.spotify) {
+    activity = {
+      prefix: "Ouvindo",
+      name: d.spotify.song || "Spotify",
+      details: d.spotify.artist || "",
+      image: d.spotify.album_art_url || ""
+    };
+  } else if (Array.isArray(d.activities)) {
+    const act = d.activities.find(a => [0, 1, 2, 3, 5].includes(a.type)) || d.activities.find(a => a.type === 4);
+    if (act) {
+      if (act.type === 4) {
+        activity = { prefix: "", name: act.state || "", details: "", image: "" };
+      } else {
+        const prefixMap = { 0: "Jogando", 1: "Transmitindo", 2: "Ouvindo", 3: "Assistindo", 5: "Competindo em" };
+        activity = {
+          prefix: prefixMap[act.type] || "Jogando",
+          name: act.name || "",
+          details: act.details || act.state || "",
+          image: resolveDiscordAsset(act.application_id, act.assets?.large_image || act.assets?.small_image)
+        };
+      }
+    }
+  }
+
+  return {
+    discordId: u.id,
+    username: u.username || "",
+    displayName: u.global_name || u.display_name || u.username || "",
+    avatar: avatarUrl,
+    status: d.discord_status || "offline",
+    activity,
+    badges: mapDiscordFlagsToBadges(u.public_flags),
+    source: "lanyard"
+  };
+}
+
+async function fetchFromDiscordLookup(cleanId) {
+  try {
+    const res = await fetch(`https://discordlookup.mesalytic.moe/v1/user/${cleanId}`);
+    if (res.ok) {
+      const u = await res.json();
+      if (u && u.id && u.username) {
+        let avatarUrl = u.avatar?.link || "";
+        if (avatarUrl && !avatarUrl.includes("size=")) {
+          avatarUrl += (avatarUrl.includes("?") ? "&" : "?") + "size=256";
+        }
+        return {
+          discordId: u.id,
+          username: u.username,
+          displayName: u.global_name || u.username,
+          avatar: avatarUrl || getDefaultDiscordAvatar(u.id),
+          status: null,
+          activity: null,
+          badges: mapDiscordFlagsToBadges(u.public_flags, u.badges),
+          source: "lookup"
+        };
+      }
+    }
+  } catch (_) {}
+
+  try {
+    const res2 = await fetch(`https://japi.rest/discord/v1/user/${cleanId}`);
+    if (res2.ok) {
+      const json2 = await res2.json();
+      const u2 = json2?.data;
+      if (u2 && u2.id && u2.username) {
+        return {
+          discordId: u2.id,
+          username: u2.username,
+          displayName: u2.global_name || u2.username,
+          avatar: u2.avatarURL || getDefaultDiscordAvatar(u2.id),
+          status: null,
+          activity: null,
+          badges: mapDiscordFlagsToBadges(u2.public_flags, u2.public_flags_array),
+          source: "lookup"
+        };
+      }
+    }
+  } catch (_) {}
+
+  return null;
+}
+
+async function fetchDiscordUser(discordId) {
+  const cleanId = String(discordId || "").replace(/\D/g, "");
+  if (cleanId.length < 16 || cleanId.length > 21) return null;
+
+  let parsed = null;
+  try {
+    parsed = await fetchFromLanyard(cleanId);
+  } catch (_) {}
+
+  if (!parsed) {
+    parsed = await fetchFromDiscordLookup(cleanId);
+  }
+
+  if (parsed) {
+    liveDiscordCache[cleanId] = parsed;
+  }
+  return parsed;
+}
+
+async function refreshAllDiscord() {
+  const ids = [...new Set((appData.profiles || [])
+    .filter(p => !p.hidden)
+    .map(p => String(p.discordId || "").replace(/\D/g, ""))
+    .filter(id => id.length >= 16 && id.length <= 21))];
+
+  if (!ids.length) return;
+  await Promise.all(ids.map(id => fetchDiscordUser(id)));
+  renderCards();
+}
+
+/* ══ RESOLUÇÃO DE PERFIL PARA EXIBIÇÃO ══ */
+function resolveProfileView(raw) {
+  const cleanId = String(raw.discordId || "").replace(/\D/g, "");
+  const live = liveDiscordCache[cleanId] || null;
+
+  const username = cleanUsername(raw.username) || live?.username || raw.id || "membro";
+  const avatar = (raw.avatar || "").trim() || live?.avatar || "";
+
+  const statusMode = raw.status || "auto";
+  const status = statusMode !== "auto" ? statusMode : (live?.status || "online");
+
+  const actMode = raw.actMode || (raw.activity?.name || raw.activity?.details ? "manual" : "auto");
+  let activity = null;
+  if (actMode === "manual" && raw.activity && (raw.activity.name || raw.activity.details)) {
+    activity = {
+      prefix: raw.activity.prefix !== undefined ? raw.activity.prefix : "Jogando",
+      name: raw.activity.name || "",
+      details: raw.activity.details || "",
+      image: raw.activity.image || ""
+    };
+  } else if (actMode === "auto" && live?.activity) {
+    activity = live.activity;
+  }
+
+  const effectiveBadges = Array.isArray(raw.badges) && raw.badges.length > 0
+    ? raw.badges
+    : (live?.badges || []);
+
+  return {
+    ...raw,
+    discordId: cleanId,
+    username,
+    avatar,
+    statusMode,
+    status,
+    actMode,
+    activity,
+    badges: effectiveBadges,
+    socials: raw.socials || {},
+    style: {
+      font: raw.style?.font || "Inter",
+      size: raw.style?.size || 22,
+      spacing: raw.style?.spacing !== undefined ? raw.style?.spacing : 0,
+      c1: raw.style?.c1 || "#ffffff",
+      c2: raw.style?.c2 || "#c0c0c0",
+      grad: !!raw.style?.grad,
+      border: raw.style?.border || "",
+      glowColor: raw.style?.glowColor || appData.accentColor || "#8b5cf6",
+      glowSize: raw.style?.glowSize || 0
+    }
+  };
+}
+
+function renderCards() {
+  const grid = document.getElementById("grid");
+  grid.innerHTML = "";
+
+  const allProfiles = appData.profiles || [];
+  const visibleProfiles = allProfiles.filter(p => !p.hidden);
+  const hiddenProfiles = allProfiles.filter(p => p.hidden);
+
+  const hiddenBtn = document.getElementById("stage-hidden-btn");
+  document.getElementById("sh-hidden-count").textContent = hiddenProfiles.length;
+  hiddenBtn.style.display = hiddenProfiles.length > 0 ? "inline-block" : "none";
+
+  let onlineCount = 0;
+
+  if (visibleProfiles.length === 0) {
+    grid.innerHTML = `<div class="empty-team-msg">Nenhum membro ativo no time no momento.</div>`;
+  }
+
+  visibleProfiles.forEach(raw => {
+    const p = resolveProfileView(raw);
+    if (p.status !== "offline") onlineCount++;
+
+    const card = document.createElement("article");
+    card.className = "card";
+    card.dataset.st = p.status || "offline";
+    if (p.style.border) card.style.setProperty("--cb", p.style.border);
+    if (p.style.glowSize > 0) {
+      card.style.setProperty("--cg", p.style.glowColor);
+      card.style.setProperty("--cgs", `${p.style.glowSize}px`);
+    }
+
+    const nameStyle = p.style.grad
+      ? `font-family:${p.style.font};font-size:${p.style.size}px;letter-spacing:${p.style.spacing}em;background:linear-gradient(135deg,${p.style.c1},${p.style.c2});-webkit-background-clip:text;background-clip:text;color:transparent;`
+      : `font-family:${p.style.font};font-size:${p.style.size}px;letter-spacing:${p.style.spacing}em;background:none;color:${p.style.c1};`;
+
+    const avatarSrc = p.avatar || DEFAULT_AVATAR;
+    const statusLabel = { online: "Online", idle: "Ausente", dnd: "Não perturbe", offline: "Offline" }[p.status] || "Online";
+
+    const badgesHtml = p.badges
+      .filter(k => DISCORD_BADGES[k])
+      .map(k => `<img src="${DISCORD_BADGES[k].icon}" alt="${DISCORD_BADGES[k].label}" title="${DISCORD_BADGES[k].label}">`)
+      .join("");
+
+    let activityHtml = statusLabel;
+    if (p.activity && (p.activity.name || p.activity.details)) {
+      const pref = p.activity.prefix ? `${escapeHtml(p.activity.prefix)} ` : "";
+      const mainAct = p.activity.name ? `<b>${escapeHtml(p.activity.name)}</b>` : "";
+      const det = p.activity.details ? `${mainAct ? " · " : ""}${escapeHtml(p.activity.details)}` : "";
+      activityHtml = `${pref}${mainAct}${det}`;
+    }
+
+    const gameImgHtml = p.activity?.image
+      ? `<img class="dw-gi" src="${escapeHtml(p.activity.image)}" alt="">`
+      : "";
+
+    const socialsHtml = Object.entries(SOCIAL_ICONS)
+      .filter(([key]) => p.socials[key])
+      .map(([key, meta]) => `<a href="${escapeHtml(p.socials[key])}" class="${meta.cls}" target="_blank" rel="noopener" aria-label="${meta.label}">${meta.svg}</a>`)
+      .join("");
+
+    card.innerHTML = `
+      <div class="dc">${escapeHtml(p.deco || "")}</div>
+      <button class="card-edit-btn" type="button" title="Editar ou remover membro" aria-label="Editar membro">
+        <svg viewBox="0 0 24 24"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+      </button>
+      <div class="av">
+        <img class="pic" src="${avatarSrc}" alt="${escapeHtml(p.name)}">
+        <button class="av-edit" type="button" title="Editar membro">
+          <svg viewBox="0 0 24 24"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+        </button>
+      </div>
+      <div class="nm" style="${nameStyle}">${escapeHtml(p.name)}</div>
+      ${p.role ? `<div class="tg">${escapeHtml(p.role)}</div>` : ""}
+      <div class="bio">${escapeHtml(p.bio || "")}</div>
+      <div class="act ${p.activity ? "" : "is-empty"}">
+        <div class="dw-av">
+          <img class="dw-pic" src="${avatarSrc}" alt="">
+          <span class="dw-st ${p.status || "online"}"></span>
+        </div>
+        <div class="dw-t">
+          <div class="dw-n">
+            <b>${escapeHtml(p.name)}</b>
+            <span class="copy-un" title="Copiar @">@${escapeHtml(p.username)}</span>
+            <span class="dw-bd">${badgesHtml}</span>
+          </div>
+          <div class="dw-a">${activityHtml}</div>
+        </div>
+        ${gameImgHtml}
+        <div class="dw-logo" title="${p.discordId ? "ID: " + escapeHtml(p.discordId) : "Discord"}">${DISCORD_SVG}</div>
+      </div>
+      <div class="soc">${socialsHtml}</div>
+    `;
+
+    card.querySelector(".card-edit-btn").addEventListener("click", () => openCustomize(raw.id));
+    card.querySelector(".av-edit").addEventListener("click", () => openCustomize(raw.id));
+    card.querySelector(".copy-un").addEventListener("click", () => {
+      navigator.clipboard?.writeText(p.username);
+      toast(`@${p.username} copiado`);
+    });
+
+    card.addEventListener("mousemove", e => {
+      const r = card.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width - 0.5;
+      const y = (e.clientY - r.top) / r.height - 0.5;
+      card.classList.add("tilting");
+      card.style.setProperty("--rx", `${(-y * 7).toFixed(2)}deg`);
+      card.style.setProperty("--ry", `${(x * 7).toFixed(2)}deg`);
+    });
+    card.addEventListener("mouseleave", () => {
+      card.classList.remove("tilting");
+      card.style.setProperty("--rx", "0deg");
+      card.style.setProperty("--ry", "0deg");
+    });
+
+    if (document.body.classList.contains("entered")) card.classList.add("show");
+    grid.appendChild(card);
+  });
+
+  document.getElementById("onl").textContent = onlineCount;
+  document.getElementById("sh-on").textContent = onlineCount;
+}
+
+/* ══ ADICIONAR / REMOVER (OCULTAR OU APAGAR) ══ */
+async function addNewMember() {
+  if (!isAdmin) return;
+  if (!Array.isArray(appData.profiles)) appData.profiles = [];
+  const nextNum = appData.profiles.length + 1;
+  const newId = `usr_${Date.now().toString(36)}`;
+  const newProfile = {
+    id: newId,
+    name: `Membro ${String(nextNum).padStart(2, "0")}`,
+    role: "Member",
+    discordId: "",
+    avatar: "",
+    bio: "",
+    hidden: false,
+    socials: {
+      discord: "",
+      instagram: "",
+      github: "",
+      tiktok: "",
+      youtube: "",
+      website: ""
+    }
+  };
+  appData.profiles.push(newProfile);
+  const saved = await saveState();
+  renderCards();
+  renderTeamManagerList();
+  openCustomize(newId);
+  if (saved) toast("Novo membro salvo em JSON");
+}
+
+async function toggleMemberHidden(id) {
+  if (!isAdmin) return;
+  const prof = appData.profiles.find(p => p.id === id);
+  if (!prof) return;
+  prof.hidden = !prof.hidden;
+  const saved = await saveState();
+  applySiteSettings();
+  renderCards();
+  renderTeamManagerList();
+  if (saved) {
+    toast(prof.hidden ? `${prof.name} ocultado para todos (dados mantidos)` : `${prof.name} visível novamente para todos`);
+  }
+}
+
+async function deleteMemberPermanently(id) {
+  if (!isAdmin) return;
+  const prof = appData.profiles.find(p => p.id === id);
+  if (!prof) return;
+  appData.profiles = appData.profiles.filter(p => p.id !== id);
+  const saved = await saveState();
+  applySiteSettings();
+  renderCards();
+  renderTeamManagerList();
+  if (saved) toast(`${prof.name} apagado do JSON`);
+}
+
+/* ══ PAINEL ADMIN (GERENCIAR TIME + SITE + JSON) ══ */
+const mgrOverlay = document.getElementById("admin-mgr-overlay");
+
+function switchMgrTab(tabName) {
+  document.querySelectorAll(".mtab-btn").forEach(b => b.classList.toggle("active", b.dataset.tab === tabName));
+  document.querySelectorAll(".tab-pane").forEach(p => p.classList.toggle("active", p.id === `pane-${tabName}`));
+  if (tabName === "team") renderTeamManagerList();
+  if (tabName === "site") fillSiteSettingsForm();
+  if (tabName === "json") {
+    const { binId, masterKey } = getJsonBinConfig();
+    document.getElementById("cfg-jsonbin-id").value = binId;
+    document.getElementById("cfg-jsonbin-key").value = masterKey;
+    document.getElementById("json-editor").value = JSON.stringify(appData, null, 4);
+  }
+}
+
+function openAdminManager(tabName = "team") {
+  if (!isAdmin) return;
+  switchMgrTab(tabName);
+  mgrOverlay.classList.add("open");
+}
+
+function renderTeamManagerList() {
+  const activeList = document.getElementById("mgr-active-list");
+  const hiddenList = document.getElementById("mgr-hidden-list");
+  const active = appData.profiles.filter(p => !p.hidden);
+  const hidden = appData.profiles.filter(p => p.hidden);
+
+  document.getElementById("mgr-active-count").textContent = active.length;
+  document.getElementById("mgr-hidden-count").textContent = hidden.length;
+  document.getElementById("mgr-hidden-wrap").style.display = hidden.length ? "flex" : "none";
+
+  const buildRow = (p, isHidden) => {
+    const resolved = resolveProfileView(p);
+    const row = document.createElement("div");
+    row.className = `tm-item ${isHidden ? "is-hidden" : ""}`;
+    row.innerHTML = `
+      <img src="${resolved.avatar || DEFAULT_AVATAR}" alt="">
+      <div class="tm-info">
+        <b>${escapeHtml(p.name)}</b>
+        <span>${escapeHtml(p.role || p.id)}</span>
+      </div>
+      <div class="tm-actions">
+        <button type="button" class="tm-mini-btn edit">Editar</button>
+        <button type="button" class="tm-mini-btn ${isHidden ? "show" : "hide"}">${isHidden ? "Readicionar" : "Ocultar"}</button>
+        <button type="button" class="tm-mini-btn del">Apagar</button>
+      </div>
+    `;
+    row.querySelector(".edit").addEventListener("click", () => {
+      mgrOverlay.classList.remove("open");
+      openCustomize(p.id);
+    });
+    row.querySelector(isHidden ? ".show" : ".hide").addEventListener("click", () => {
+      toggleMemberHidden(p.id);
+    });
+    const delBtn = row.querySelector(".del");
+    delBtn.addEventListener("click", () => {
+      if (!delBtn.classList.contains("confirming")) {
+        delBtn.classList.add("confirming");
+        delBtn.textContent = "Confirmar?";
+        setTimeout(() => {
+          delBtn.classList.remove("confirming");
+          delBtn.textContent = "Apagar";
+        }, 3000);
+        return;
+      }
+      deleteMemberPermanently(p.id);
+    });
+    return row;
+  };
+
+  activeList.innerHTML = active.length ? "" : `<div style="font-size:12.5px;color:var(--m)">Nenhum membro ativo.</div>`;
+  active.forEach(p => activeList.appendChild(buildRow(p, false)));
+
+  hiddenList.innerHTML = "";
+  hidden.forEach(p => hiddenList.appendChild(buildRow(p, true)));
+}
+
+function fillSiteSettingsForm() {
+  document.getElementById("cfg-siteTitle").value = appData.siteTitle || "";
+  document.getElementById("cfg-entranceText").value = appData.entranceText || "";
+  document.getElementById("cfg-entranceSub").value = appData.entranceSub || "";
+  document.getElementById("cfg-heroTitle").value = appData.heroTitle || "";
+  document.getElementById("cfg-heroSubtitle").value = appData.heroSubtitle || "";
+  document.getElementById("cfg-accentColor").value = appData.accentColor || "#8b5cf6";
+  document.getElementById("cfg-bgUrl").value = appData.bgUrl || "";
+  document.getElementById("cfg-bgBlur").value = appData.bgBlur ?? 6;
+  document.getElementById("cfg-bgDim").value = appData.bgDim ?? 68;
+  document.getElementById("cfg-musicUrl").value = appData.musicUrl || "";
+}
+
+document.querySelectorAll(".mtab-btn").forEach(btn => {
+  btn.addEventListener("click", () => switchMgrTab(btn.dataset.tab));
+});
+
+document.getElementById("open-team-mgr-btn").addEventListener("click", () => openAdminManager("team"));
+document.getElementById("stage-hidden-btn").addEventListener("click", () => openAdminManager("team"));
+document.getElementById("open-site-cfg-btn").addEventListener("click", () => openAdminManager("site"));
+document.getElementById("mgr-add-btn").addEventListener("click", () => {
+  mgrOverlay.classList.remove("open");
+  addNewMember();
+});
+document.getElementById("add-member-btn").addEventListener("click", addNewMember);
+document.getElementById("mgr-close").addEventListener("click", () => mgrOverlay.classList.remove("open"));
+mgrOverlay.addEventListener("click", e => { if (e.target === mgrOverlay) mgrOverlay.classList.remove("open"); });
+
+document.getElementById("cfg-jsonbin-save").addEventListener("click", async () => {
+  if (!isAdmin) return;
+  const binId = document.getElementById("cfg-jsonbin-id").value.trim();
+  const masterKey = document.getElementById("cfg-jsonbin-key").value.trim();
+  appData.jsonBinId = binId;
+  if (binId) localStorage.setItem(JSONBIN_ID_KEY, binId);
+  else localStorage.removeItem(JSONBIN_ID_KEY);
+  if (masterKey) localStorage.setItem(JSONBIN_KEY_KEY, masterKey);
+  else localStorage.removeItem(JSONBIN_KEY_KEY);
+
+  const saved = await saveState();
+  if (saved) toast("Nuvem JSONBin conectada e salva!");
+});
+
+document.getElementById("cfg-save-btn").addEventListener("click", async () => {
+  if (!isAdmin) return;
+  appData.siteTitle = document.getElementById("cfg-siteTitle").value.trim() || "AIM";
+  appData.entranceText = document.getElementById("cfg-entranceText").value.trim() || appData.siteTitle;
+  appData.entranceSub = document.getElementById("cfg-entranceSub").value.trim();
+  appData.heroTitle = document.getElementById("cfg-heroTitle").value.trim() || appData.siteTitle;
+  appData.heroSubtitle = document.getElementById("cfg-heroSubtitle").value.trim();
+  appData.accentColor = document.getElementById("cfg-accentColor").value || "#8b5cf6";
+  appData.bgUrl = document.getElementById("cfg-bgUrl").value.trim();
+  appData.bgBlur = Number(document.getElementById("cfg-bgBlur").value) || 0;
+  appData.bgDim = Number(document.getElementById("cfg-bgDim").value) || 0;
+  appData.musicUrl = document.getElementById("cfg-musicUrl").value.trim();
+
+  const btn = document.getElementById("cfg-save-btn");
+  btn.disabled = true;
+  const saved = await saveState();
+  btn.disabled = false;
+
+  applySiteSettings();
+  renderCards();
+  if (saved) toast("Configurações salvas em JSON para todos");
+});
+
+document.getElementById("json-copy-btn").addEventListener("click", () => {
+  const txt = document.getElementById("json-editor").value;
+  navigator.clipboard?.writeText(txt);
+  toast("JSON copiado");
+});
+
+document.getElementById("json-download-btn").addEventListener("click", () => {
+  const blob = new Blob([JSON.stringify(appData, null, 4)], { type: "application/json;charset=utf-8" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = "dados.json";
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  URL.revokeObjectURL(url);
+  toast("Arquivo dados.json baixado");
+});
+
+document.getElementById("json-import-file").addEventListener("change", e => {
+  const file = e.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = async () => {
+    try {
+      const parsed = JSON.parse(reader.result);
+      if (!parsed || typeof parsed !== "object" || !Array.isArray(parsed.profiles)) {
+        toast("JSON inválido: precisa conter 'profiles'");
+        return;
+      }
+      appData = normalizeState(parsed);
+      const saved = await saveState();
+      applySiteSettings();
+      renderCards();
+      await refreshAllDiscord();
+      if (saved) toast("JSON importado e atualizado para todos");
+    } catch (_) {
+      toast("Erro ao ler o arquivo JSON");
+    }
+    e.target.value = "";
+  };
+  reader.readAsText(file);
+});
+
+document.getElementById("json-apply-btn").addEventListener("click", async () => {
+  if (!isAdmin) return;
+  const btn = document.getElementById("json-apply-btn");
+  try {
+    const parsed = JSON.parse(document.getElementById("json-editor").value);
+    if (!parsed || typeof parsed !== "object" || !Array.isArray(parsed.profiles)) {
+      toast("JSON inválido: precisa conter o array 'profiles'");
+      return;
+    }
+    appData = normalizeState(parsed);
+    btn.disabled = true;
+    btn.textContent = "Aplicando...";
+    const saved = await saveState();
+    btn.disabled = false;
+    btn.textContent = "Aplicar JSON";
+
+    applySiteSettings();
+    renderCards();
+    await refreshAllDiscord();
+    if (saved) toast("JSON atualizado para todos!");
+  } catch (err) {
+    btn.disabled = false;
+    btn.textContent = "Aplicar JSON";
+    toast("Erro de sintaxe no JSON");
+  }
+});
+
+document.getElementById("json-reset-all-btn").addEventListener("click", async () => {
+  if (!isAdmin) return;
+  appData = cloneObj(DEFAULT_JSON);
+  const saved = await saveState();
+  applySiteSettings();
+  renderCards();
+  switchMgrTab("json");
+  if (saved) toast("JSON inicial restaurado");
+});
+
+/* ══ CONTROLE DE SENHA ADMIN ══ */
+const authOverlay = document.getElementById("auth-overlay");
+const authModalBox = document.getElementById("auth-modal-box");
+const authPassInput = document.getElementById("auth-pass");
+const lockBtn = document.getElementById("admin-lock-btn");
+
+function syncAdminState() {
+  document.body.classList.toggle("admin-unlocked", isAdmin);
+  lockBtn.textContent = isAdmin ? "🔓" : "🔒";
+  lockBtn.title = isAdmin ? "Bloquear modo edição" : "Acesso de edição";
+  if (!isAdmin) {
+    mgrOverlay.classList.remove("open");
+    document.getElementById("customize-overlay").classList.remove("open");
+  }
+}
+
+function openAuthModal() {
+  if (isAdmin) {
+    isAdmin = false;
+    sessionStorage.removeItem(AUTH_SESSION_KEY);
+    syncAdminState();
+    toast("Modo edição bloqueado");
+    return;
+  }
+  authPassInput.value = "";
+  authOverlay.classList.add("open");
+  setTimeout(() => authPassInput.focus(), 40);
+}
+
+function verifyPassword() {
+  if (checkAdminPass(authPassInput.value)) {
+    isAdmin = true;
+    sessionStorage.setItem(AUTH_SESSION_KEY, "1");
+    authOverlay.classList.remove("open");
+    syncAdminState();
+    toast("Modo edição desbloqueado");
+  } else {
+    authModalBox.classList.remove("shake");
+    void authModalBox.offsetWidth;
+    authModalBox.classList.add("shake");
+    authPassInput.value = "";
+    authPassInput.focus();
+    toast("Senha incorreta");
+  }
+}
+
+lockBtn.addEventListener("click", openAuthModal);
+document.getElementById("topbar-logo").addEventListener("dblclick", openAuthModal);
+document.getElementById("topbar-title").addEventListener("dblclick", openAuthModal);
+document.getElementById("auth-submit").addEventListener("click", verifyPassword);
+document.getElementById("auth-close").addEventListener("click", () => authOverlay.classList.remove("open"));
+authOverlay.addEventListener("click", e => { if (e.target === authOverlay) authOverlay.classList.remove("open"); });
+authPassInput.addEventListener("keydown", e => {
+  if (e.key === "Enter") {
+    e.preventDefault();
+    verifyPassword();
+  }
+});
+
+/* ══ INTRO ZOOM TRANSITION ══ */
+const introEl = document.getElementById("intro");
+const mainEl = document.getElementById("main");
+let entered = false;
+
+function enterSite() {
+  if (entered) return;
+  entered = true;
+  document.body.classList.add("trans");
+  introEl.classList.add("zoom");
+
+  if (appData.musicUrl) {
+    const aud = document.getElementById("aud");
+    aud.src = appData.musicUrl;
+    aud.volume = 0.4;
+    aud.play().catch(() => {});
+  }
+
+  setTimeout(() => {
+    document.body.classList.add("entered");
+    mainEl.classList.add("on");
+    document.querySelectorAll(".card").forEach(c => c.classList.add("show"));
+  }, 620);
+
+  setTimeout(() => {
+    introEl.classList.add("out");
+    document.body.classList.remove("trans");
+  }, 1150);
+
+  setTimeout(() => {
+    introEl.style.display = "none";
+  }, 1550);
+}
+
+introEl.addEventListener("click", enterSite);
+introEl.addEventListener("keydown", e => {
+  if (e.key === "Enter" || e.key === " ") {
+    e.preventDefault();
+    enterSite();
+  }
+});
+
+/* ══ MODAL INDIVIDUAL DO MEMBRO ══ */
+const overlay = document.getElementById("customize-overlay");
+const previewEl = document.getElementById("cust-preview");
+let selectedFont = "Inter";
+let selectedStatus = "auto";
+let selectedBadges = [];
+let tempPic = "";
+let tempActImg = "";
+let deleteCardArmed = false;
+
+function updatePreview() {
+  const name = document.getElementById("cu-name").value.trim() || "seu nome";
+  const size = document.getElementById("cust-size").value || 22;
+  const spacing = document.getElementById("cust-spacing").value || 0;
+  const c1 = document.getElementById("cu-c1").value;
+  const c2 = document.getElementById("cu-c2").value;
+  const grad = document.getElementById("cu-g").checked;
+
+  previewEl.textContent = name;
+  previewEl.style.fontFamily = selectedFont;
+  previewEl.style.fontSize = `${size}px`;
+  previewEl.style.letterSpacing = `${spacing}em`;
+  if (grad) {
+    previewEl.style.background = `linear-gradient(135deg, ${c1}, ${c2})`;
+    previewEl.style.webkitBackgroundClip = "text";
+    previewEl.style.backgroundClip = "text";
+    previewEl.style.color = "transparent";
+  } else {
+    previewEl.style.background = "none";
+    previewEl.style.color = c1;
+  }
+}
+
+function syncActModeVisibility() {
+  const mode = document.getElementById("cu-act-mode").value;
+  document.getElementById("cu-act-fields").classList.toggle("hidden", mode !== "manual");
+}
+
+function renderBadgePills() {
+  const box = document.getElementById("cu-badges");
+  box.innerHTML = Object.entries(DISCORD_BADGES).map(([key, b]) => `
+    <button type="button" class="bd-pill ${selectedBadges.includes(key) ? "active" : ""}" data-bd="${key}">
+      <img src="${b.icon}" alt="">${b.label}
+    </button>
+  `).join("");
+  box.querySelectorAll(".bd-pill").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const key = btn.dataset.bd;
+      if (selectedBadges.includes(key)) {
+        selectedBadges = selectedBadges.filter(k => k !== key);
+      } else {
+        selectedBadges.push(key);
+      }
+      renderBadgePills();
+    });
+  });
+}
+
+function openCustomize(profileId) {
+  if (!isAdmin) return;
+  const raw = appData.profiles.find(x => x.id === profileId);
+  if (!raw) return;
+  editingProfileId = profileId;
+  const p = resolveProfileView(raw);
+
+  deleteCardArmed = false;
+  const delBtn = document.getElementById("cust-delete-btn");
+  delBtn.textContent = "Apagar membro";
+
+  const hideBtn = document.getElementById("cust-toggle-hide");
+  hideBtn.textContent = raw.hidden ? "Readicionar ao time" : "Ocultar do time (sem apagar)";
+
+  document.getElementById("cust-who").textContent = `${raw.id} · @${p.username}`;
+  document.getElementById("cu-dc-id").value = raw.discordId || "";
+  document.getElementById("cu-dc-user").value = raw.username || "";
+
+  selectedStatus = raw.status || "auto";
+  document.querySelectorAll("#cu-st-pills .st-pill").forEach(btn => {
+    btn.classList.toggle("active", btn.dataset.st === selectedStatus);
+  });
+
+  const actMode = raw.actMode || (raw.activity?.name || raw.activity?.details ? "manual" : "auto");
+  document.getElementById("cu-act-mode").value = actMode;
+  const actSource = raw.activity || { prefix: "Jogando", name: "", details: "", image: "" };
+  document.getElementById("cu-act-prefix").value = actSource.prefix !== undefined ? actSource.prefix : "Jogando";
+  document.getElementById("cu-act-name").value = actSource.name || "";
+  document.getElementById("cu-act-details").value = actSource.details || "";
+  tempActImg = actSource.image || "";
+  document.getElementById("cu-act-img").value = tempActImg.startsWith("http") ? tempActImg : "";
+  document.getElementById("cu-act-img-prev").src = tempActImg || DEFAULT_GAME_ICON;
+  syncActModeVisibility();
+
+  selectedBadges = [...(raw.badges || [])];
+  renderBadgePills();
+
+  document.getElementById("cu-name").value = raw.name || "";
+  document.getElementById("cu-role").value = raw.role || "";
+  document.getElementById("cu-bio").value = raw.bio || "";
+  tempPic = raw.avatar || "";
+  document.getElementById("cu-pic-prev").src = tempPic || liveDiscordCache[p.discordId]?.avatar || DEFAULT_AVATAR;
+  document.getElementById("cu-pic-url").value = tempPic.startsWith("http") ? tempPic : "";
+
+  selectedFont = p.style.font;
+  document.querySelectorAll(".fp-btn").forEach(btn => {
+    btn.classList.toggle("active", btn.dataset.font === selectedFont);
+  });
+
+  document.getElementById("cust-size").value = p.style.size;
+  document.getElementById("cust-spacing").value = p.style.spacing;
+  document.getElementById("cu-c1").value = p.style.c1;
+  document.getElementById("cu-c2").value = p.style.c2;
+  document.getElementById("cu-g").checked = p.style.grad;
+  document.getElementById("cu-b").value = p.style.border || "#ffffff";
+  document.getElementById("cu-gc").value = p.style.glowColor || appData.accentColor || "#8b5cf6";
+  document.getElementById("cu-gl").value = p.style.glowSize || 0;
+  document.getElementById("cu-deco").value = raw.deco || "";
+
+  const socBox = document.getElementById("cu-soc");
+  socBox.innerHTML = Object.keys(SOCIAL_ICONS).map(key => `
+    <input class="cust-input" data-soc="${key}" placeholder="${SOCIAL_ICONS[key].label} (https://...)" value="${raw.socials?.[key] || ""}">
+  `).join("");
+
+  updatePreview();
+  overlay.classList.add("open");
+}
+
+document.querySelectorAll("#cu-st-pills .st-pill").forEach(btn => {
+  btn.addEventListener("click", () => {
+    selectedStatus = btn.dataset.st;
+    document.querySelectorAll("#cu-st-pills .st-pill").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+  });
+});
+
+document.getElementById("cu-act-mode").addEventListener("change", syncActModeVisibility);
+
+document.getElementById("cu-act-img").addEventListener("input", e => {
+  const val = e.target.value.trim();
+  tempActImg = val;
+  document.getElementById("cu-act-img-prev").src = val || DEFAULT_GAME_ICON;
+});
+
+document.getElementById("cu-act-file").addEventListener("change", async e => {
+  const file = e.target.files[0];
+  if (!file) return;
+  const compressed = await compressImageFile(file, 160, 0.85);
+  if (!compressed) return;
+  tempActImg = compressed;
+  document.getElementById("cu-act-img-prev").src = tempActImg;
+  document.getElementById("cu-act-img").value = "";
+  e.target.value = "";
+});
+
+document.getElementById("cu-dc-sync").addEventListener("click", async () => {
+  if (!isAdmin) return;
+  const idVal = document.getElementById("cu-dc-id").value.replace(/\D/g, "");
+  if (idVal.length < 16 || idVal.length > 21) {
+    toast("Digite um discordId válido (17 a 20 dígitos)");
+    return;
+  }
+  const btn = document.getElementById("cu-dc-sync");
+  btn.textContent = "Buscando...";
+  btn.disabled = true;
+  const info = await fetchDiscordUser(idVal);
+  btn.textContent = "Sincronizar";
+  btn.disabled = false;
+
+  if (!info) {
+    toast("Usuário não encontrado nesse ID");
+    return;
+  }
+
+  document.getElementById("cu-dc-id").value = info.discordId;
+  if (info.username) document.getElementById("cu-dc-user").value = info.username;
+
+  const curName = document.getElementById("cu-name").value.trim();
+  if (!curName || /^(Fundador|Membro \d+)$/i.test(curName)) {
+    document.getElementById("cu-name").value = info.displayName || info.username;
+    updatePreview();
+  }
+
+  if (info.avatar) {
+    tempPic = info.avatar;
+    document.getElementById("cu-pic-prev").src = info.avatar;
+    document.getElementById("cu-pic-url").value = info.avatar;
+  }
+
+  if (Array.isArray(info.badges) && info.badges.length > 0) {
+    selectedBadges = [...new Set([...selectedBadges, ...info.badges])];
+    renderBadgePills();
+  }
+
+  if (info.status) {
+    selectedStatus = info.status;
+    document.querySelectorAll("#cu-st-pills .st-pill").forEach(b => {
+      b.classList.toggle("active", b.dataset.st === selectedStatus);
+    });
+  }
+
+  if (info.activity) {
+    document.getElementById("cu-act-mode").value = "manual";
+    syncActModeVisibility();
+    document.getElementById("cu-act-prefix").value = info.activity.prefix || "Jogando";
+    document.getElementById("cu-act-name").value = info.activity.name || "";
+    document.getElementById("cu-act-details").value = info.activity.details || "";
+    if (info.activity.image) {
+      tempActImg = info.activity.image;
+      document.getElementById("cu-act-img").value = info.activity.image;
+      document.getElementById("cu-act-img-prev").src = info.activity.image;
+    }
+  }
+
+  toast(info.source === "lanyard"
+    ? `Sincronizado ao vivo: @${info.username}`
+    : `Usuário encontrado: @${info.username}`);
+});
+
+document.querySelectorAll(".fp-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    selectedFont = btn.dataset.font;
+    document.querySelectorAll(".fp-btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    updatePreview();
+  });
+});
+
+["cu-name", "cust-size", "cust-spacing", "cu-c1", "cu-c2", "cu-g"].forEach(id => {
+  document.getElementById(id).addEventListener("input", updatePreview);
+});
+
+document.getElementById("cu-pic-file").addEventListener("change", async e => {
+  const file = e.target.files[0];
+  if (!file) return;
+  const compressed = await compressImageFile(file, 256, 0.85);
+  if (!compressed) return;
+  tempPic = compressed;
+  document.getElementById("cu-pic-prev").src = tempPic;
+  document.getElementById("cu-pic-url").value = "";
+  e.target.value = "";
+});
+
+document.getElementById("cu-pic-url").addEventListener("input", e => {
+  const val = e.target.value.trim();
+  tempPic = val;
+  document.getElementById("cu-pic-prev").src = val || DEFAULT_AVATAR;
+});
+
+document.getElementById("cu-pic-clear").addEventListener("click", () => {
+  tempPic = "";
+  document.getElementById("cu-pic-url").value = "";
+  document.getElementById("cu-pic-prev").src = DEFAULT_AVATAR;
+});
+
+document.getElementById("cust-save").addEventListener("click", async () => {
+  if (!isAdmin || !editingProfileId) return;
+  const prof = appData.profiles.find(x => x.id === editingProfileId);
+  if (!prof) return;
+
+  const socials = {};
+  document.querySelectorAll("#cu-soc input").forEach(inp => {
+    socials[inp.dataset.soc] = inp.value.trim();
+  });
+
+  const newDiscordId = document.getElementById("cu-dc-id").value.replace(/\D/g, "");
+  const actMode = document.getElementById("cu-act-mode").value;
+
+  prof.name = document.getElementById("cu-name").value.trim() || prof.name;
+  prof.role = document.getElementById("cu-role").value.trim();
+  prof.discordId = newDiscordId;
+  prof.username = cleanUsername(document.getElementById("cu-dc-user").value);
+  prof.avatar = tempPic;
+  prof.bio = document.getElementById("cu-bio").value.trim();
+  prof.status = selectedStatus;
+  prof.actMode = actMode;
+  prof.activity = {
+    prefix: document.getElementById("cu-act-prefix").value,
+    name: document.getElementById("cu-act-name").value.trim(),
+    details: document.getElementById("cu-act-details").value.trim(),
+    image: tempActImg
+  };
+  prof.badges = [...selectedBadges];
+  prof.deco = document.getElementById("cu-deco").value;
+  prof.socials = socials;
+  prof.style = {
+    font: selectedFont,
+    size: Number(document.getElementById("cust-size").value) || 22,
+    spacing: Number(document.getElementById("cust-spacing").value) || 0,
+    c1: document.getElementById("cu-c1").value,
+    c2: document.getElementById("cu-c2").value,
+    grad: document.getElementById("cu-g").checked,
+    border: document.getElementById("cu-b").value,
+    glowColor: document.getElementById("cu-gc").value,
+    glowSize: Number(document.getElementById("cu-gl").value) || 0
+  };
+
+  const btn = document.getElementById("cust-save");
+  btn.disabled = true;
+  btn.textContent = "Salvando...";
+  const saved = await saveState();
+  btn.disabled = false;
+  btn.textContent = "Salvar Alterações";
+
+  if (newDiscordId.length >= 16 && newDiscordId.length <= 21) {
+    await fetchDiscordUser(newDiscordId);
+  }
+  applySiteSettings();
+  renderCards();
+  overlay.classList.remove("open");
+  if (saved) toast("Salvo em JSON para todos!");
+});
+
+document.getElementById("cust-toggle-hide").addEventListener("click", async () => {
+  if (!isAdmin || !editingProfileId) return;
+  await toggleMemberHidden(editingProfileId);
+  overlay.classList.remove("open");
+});
+
+document.getElementById("cust-delete-btn").addEventListener("click", async () => {
+  if (!isAdmin || !editingProfileId) return;
+  const btn = document.getElementById("cust-delete-btn");
+  if (!deleteCardArmed) {
+    deleteCardArmed = true;
+    btn.textContent = "Confirmar exclusão definitiva?";
+    setTimeout(() => {
+      deleteCardArmed = false;
+      btn.textContent = "Apagar membro";
+    }, 3200);
+    return;
+  }
+  await deleteMemberPermanently(editingProfileId);
+  overlay.classList.remove("open");
+});
+
+document.getElementById("cust-close").addEventListener("click", () => overlay.classList.remove("open"));
+overlay.addEventListener("click", e => { if (e.target === overlay) overlay.classList.remove("open"); });
+
+/* ══ INICIALIZAÇÃO ══ */
+(async function init() {
+  await loadRemoteJson();
+
+  syncAdminState();
+  applySiteSettings();
+
+  const ns = (appData.siteTitle || "aim").toLowerCase().replace(/[^a-z0-9]/g, "") || "aim";
+  fetch(`https://api.counterapi.dev/v1/${ns}-site/views/up`)
+    .then(r => r.json())
+    .then(res => {
+      if (res && typeof res.count === "number") {
+        document.getElementById("sh-views").textContent = res.count.toLocaleString("pt-BR");
+      }
+    })
+    .catch(() => {});
+
+  document.getElementById("cue").addEventListener("click", () => {
+    document.getElementById("cards-stage").scrollIntoView({ behavior: "smooth" });
+  });
+
+  renderCards();
+  refreshAllDiscord();
+  setInterval(refreshAllDiscord, 30000);
+})();
+</script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"5fe066ff559a46fa89d120faeb8c6c9e","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
