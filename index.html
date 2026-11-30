@@ -1890,8 +1890,10 @@ function enterSite() {
   if (appData.musicUrl) {
     const aud = document.getElementById("aud");
     aud.src = appData.musicUrl;
-    aud.volume = 0.01;
-    aud.play().catch(() => {});
+    aud.volume = 0.03;
+    aud.play().then(() => {
+      aud.volume = 0.03;
+    }).catch(() => {});
   }
 
   setTimeout(() => {
