@@ -307,6 +307,47 @@
             }
         },
         {
+            "id": "usr_mx3fctu8",
+            "name": "Naifps71",
+            "role": "gg / EqpQueens",
+            "discordId": "696184458117644380",
+            "avatar": "https://cdn.discordapp.com/avatars/696184458117644380/23e54f39f38598e6d6d348b10f5f94b3.png",
+            "bio": "Coração congelado e trancado",
+            "hidden": false,
+            "socials": {
+                "discord": "https://discord.gg/RealVsync",
+                "instagram": "https://www.tiktok.com/@n4izinha?_r=1&_t=ZS-9Bq73sqziAI",
+                "github": "",
+                "tiktok": "https://www.instagram.com/cl4raxls?lqvp=MTFza3Ftc3V0ajlpeA%3D%3D&utm_source=qr",
+                "youtube": "",
+                "website": ""
+            },
+            "username": "an7isoci4l",
+            "status": "auto",
+            "actMode": "auto",
+            "activity": {
+                "prefix": "Jogando",
+                "name": "",
+                "details": "",
+                "image": ""
+            },
+            "badges": [
+                "nitro"
+            ],
+            "deco": "",
+            "style": {
+                "font": "Inter",
+                "size": 22,
+                "spacing": 0,
+                "c1": "#ff00ea",
+                "c2": "#c0c0c0",
+                "grad": false,
+                "border": "#ffffff",
+                "glowColor": "#ff0000",
+                "glowSize": 0
+            }
+        },
+        {
             "id": "usr_mx37z3z3",
             "name": "Federal",
             "role": "Gg / EqpVsync",
