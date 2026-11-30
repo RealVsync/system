@@ -191,7 +191,7 @@ body.entered .htag{animation:rise .8s .55s backwards}
 @media(max-width:700px){.hwrap{flex-direction:column;align-items:flex-start;gap:0;bottom:80px}.htag{text-align:left}}
 
 /* Stage / Membros */
-.stage{position:relative;flex:1;display:flex;flex-direction:column;justify-content:flex-start;align-items:center;gap:30px;padding:120px 0 90px;min-height:auto;isolation-isolate}
+.stage{position:relative;flex:1;display:flex;flex-direction:column;justify-content:flex-start;align-items:center;gap:30px;padding:120px 0 90px;min-height:auto;isolation:isolate}
 .stage::before{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;
   background:radial-gradient(55% 38% at 50% 62%,color-mix(in srgb, var(--accent) 16%, transparent),transparent 70%)}
 .stage-head{width:var(--col);display:flex;align-items:flex-end;justify-content:space-between;gap:16px}
@@ -199,7 +199,7 @@ body.entered .htag{animation:rise .8s .55s backwards}
 .stage-head small i{width:6px;height:6px;border-radius:50%;background:var(--accent);box-shadow:0 0 10px var(--accent);animation:blink 2.2s ease-in-out infinite}
 .stage-head h2{margin-top:10px;font-size:clamp(30px,4vw,46px);font-weight:800;letter-spacing:0;line-height:1;background:linear-gradient(180deg,var(--aim-ink-8) 30%,var(--aim-ink-80));-webkit-background-clip:text;background-clip:text;color:transparent}
 .stage-head .sh-count{font-family:'Geist Mono','JetBrains Mono',monospace;font-size:12px;color:var(--aim-ink-81);letter-spacing:.08em;padding:8px 14px;border-radius:99px;border:1px solid var(--aim-ink-49);background:var(--aim-ink-122)}
-.stage-head .sh-count b{color:var(--aim-ink-8);font-weight:600}
+.stage-head .sh-count b{color:var(--aim-ink-8);font-weight:600;display:inline-block}
 .stage-head .sh-right{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:flex-end}
 .stage-head .sh-views{display:inline-flex;align-items:center;gap:8px;letter-spacing:.04em}
 .stage-head .sh-views svg{width:15px;height:15px;fill:none;stroke:var(--aim-ink-8);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 4px var(--aim-ink-57))}
@@ -2276,12 +2276,41 @@ overlay.addEventListener("click", e => { if (e.target === overlay) overlay.class
 
 /* ══ INICIALIZAÇÃO ══ */
 (async function init() {
-  // Gera número aleatório de visualizações entre 10 e 389
-  const fakeViews = Math.floor(Math.random() * (389 - 10 + 1)) + 10;
   const viewsEl = document.getElementById("sh-views");
-  if (viewsEl) {
-    viewsEl.textContent = fakeViews.toLocaleString("pt-BR");
-  }
+  // Começa com um número aleatório entre 10 e 389
+  let currentViews = Math.floor(Math.random() * (389 - 10 + 1)) + 10;
+
+  const renderViews = (animate = false) => {
+    if (!viewsEl) return;
+    viewsEl.textContent = currentViews.toLocaleString("pt-BR");
+    if (animate) {
+      viewsEl.style.transition = "transform 0.25s ease, opacity 0.25s ease";
+      viewsEl.style.opacity = "0.55";
+      viewsEl.style.transform = "translateY(-1px)";
+      setTimeout(() => {
+        viewsEl.style.opacity = "1";
+        viewsEl.style.transform = "translateY(0)";
+      }, 180);
+    }
+  };
+
+  renderViews(false);
+
+  // Atualiza a cada 5 segundos simulando acessos naturais
+  setInterval(() => {
+    if (currentViews > 150) {
+      // Acima de 150: desce 3 números a cada 5 segundos
+      currentViews = Math.max(10, currentViews - 3);
+    } else if (currentViews < 150) {
+      // Abaixo de 150: sobe de 1 a 3 acessos de forma natural
+      const stepUp = Math.floor(Math.random() * 3) + 1;
+      currentViews = Math.min(389, currentViews + stepUp);
+    } else {
+      // Se bater exatamente em 150, oscila naturalmente (+1 ou -1)
+      currentViews += Math.random() < 0.5 ? 1 : -1;
+    }
+    renderViews(true);
+  }, 5000);
 
   await loadRemoteJson();
 
