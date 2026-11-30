@@ -294,11 +294,50 @@
                 "font": "Inter",
                 "size": 22,
                 "spacing": 0,
-                "c1": "#3700ff",
+                "c1": "#0011ff",
                 "c2": "#000000",
                 "grad": true,
-                "border": "#000000",
-                "glowColor": "#2b00ff",
+                "border": "#0011ff",
+                "glowColor": "#0011ff",
+                "glowSize": 8
+            }
+        },
+        {
+            "id": "usr_mx3hgoy3",
+            "name": "hydrafvm",
+            "role": "Moderador",
+            "discordId": "1243931596868813016",
+            "avatar": "https://cdn.discordapp.com/avatars/1243931596868813016/58921684c08d7535ca13fb1bc292c0fd.png",
+            "bio": "Sê exaltado, ó Deus, acima dos céus; e em toda a terra esplenda a tua glória.",
+            "hidden": false,
+            "socials": {
+                "discord": "https://discord.gg/realvsync",
+                "instagram": "",
+                "github": "",
+                "tiktok": "https://www.tiktok.com/@slhydra7",
+                "youtube": "",
+                "website": ""
+            },
+            "username": "hydrafvm",
+            "status": "auto",
+            "actMode": "auto",
+            "activity": {
+                "prefix": "Jogando",
+                "name": "",
+                "details": "",
+                "image": ""
+            },
+            "badges": [],
+            "deco": "",
+            "style": {
+                "font": "Inter",
+                "size": 22,
+                "spacing": 0,
+                "c1": "#001eff",
+                "c2": "#000000",
+                "grad": true,
+                "border": "#0017c2",
+                "glowColor": "#0011ff",
                 "glowSize": 6
             }
         },
@@ -341,6 +380,49 @@
                 "c2": "#000000",
                 "grad": true,
                 "border": "#000000",
+                "glowColor": "#00d5ff",
+                "glowSize": 8
+            }
+        },
+        {
+            "id": "usr_mx3hc5sq",
+            "name": "Mist",
+            "role": "Suporte",
+            "discordId": "1479525642294005922",
+            "avatar": "https://cdn.discordapp.com/avatars/1479525642294005922/b6937787e1164af2fd09a451d42f29cb.png",
+            "bio": "Não sou melhor que ninguém, mas também não nasci pra ser só mais um.",
+            "hidden": false,
+            "socials": {
+                "discord": "https://discord.gg/RealVsync",
+                "instagram": "",
+                "github": "",
+                "tiktok": "https://www.tiktok.com/@kauan.guelfi.da.s",
+                "youtube": "",
+                "website": ""
+            },
+            "username": "putz_eozx",
+            "status": "auto",
+            "actMode": "auto",
+            "activity": {
+                "prefix": "Jogando",
+                "name": "",
+                "details": "",
+                "image": ""
+            },
+            "badges": [
+                "nitro",
+                "hypesquad",
+                "verified"
+            ],
+            "deco": "",
+            "style": {
+                "font": "Inter",
+                "size": 22,
+                "spacing": 0,
+                "c1": "#00d5ff",
+                "c2": "#000000",
+                "grad": true,
+                "border": "#00d5ff",
                 "glowColor": "#00d5ff",
                 "glowSize": 8
             }
