@@ -171,6 +171,7 @@ body.entered #topbar{opacity:1;visibility:visible}
 /* Oculta controles administrativos até a senha ser validada */
 body:not(.admin-unlocked) .admin-only,
 body:not(.admin-unlocked) .card-edit-btn,
+body:not(.admin-unlocked) .card-order-btns,
 body:not(.admin-unlocked) .av-edit{display:none!important}
 
 /* Hero */
@@ -235,7 +236,21 @@ body.entered .htag{animation:rise .8s .55s backwards}
 .card.tilting{transition:transform .12s ease-out,border-color .35s,box-shadow .35s}
 .card:hover{--lift:-4px;border-color:var(--cb,rgba(255,255,255,.16));box-shadow:0 30px 60px -30px rgba(0,0,0,.9),0 0 var(--cgs,0px) var(--cg,transparent)}
 
-/* Customize button on card */
+/* Customize & Reorder buttons on card */
+.card-order-btns{
+  position:absolute;top:12px;left:12px;display:flex;gap:4px;
+  opacity:0;transition:.2s;z-index:10
+}
+.card:hover .card-order-btns{opacity:1}
+.card-ord-btn{
+  width:26px;height:28px;border-radius:9px;
+  background:var(--aim-ink-90);border:1px solid var(--aim-ink-25);
+  cursor:pointer;display:grid;place-items:center;transition:.2s;
+  color:var(--aim-ink-37);font-size:12px;font-weight:700
+}
+.card-ord-btn:hover:not(:disabled){background:var(--aim-ink-38);color:var(--aim-ink-8);border-color:var(--accent)}
+.card-ord-btn:disabled{opacity:.28;cursor:default}
+
 .card-edit-btn{
   position:absolute;top:12px;right:12px;width:28px;height:28px;border-radius:10px;
   background:var(--aim-ink-90);border:1px solid var(--aim-ink-25);
@@ -398,19 +413,26 @@ textarea.cust-input{resize:vertical;min-height:170px;line-height:1.45}
 .tm-list{display:flex;flex-direction:column;gap:8px}
 .tm-item{
   display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:12px;
-  background:var(--bg2);border:1px solid var(--border)
+  background:var(--bg2);border:1px solid var(--border);transition:border-color .15s,opacity .15s,background .15s
 }
+.tm-item[draggable="true"]{cursor:grab}
+.tm-item[draggable="true"]:active{cursor:grabbing}
+.tm-item.dragging{opacity:.42;border-color:var(--accent)}
+.tm-item.drag-over{border-color:var(--accent);background:color-mix(in srgb, var(--accent) 12%, var(--bg2))}
 .tm-item.is-hidden{opacity:.65;border-style:dashed}
 .tm-item img{width:38px;height:38px;border-radius:50%;object-fit:cover;background:var(--aim-ink-39);flex:none}
 .tm-info{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
-.tm-info b{font-size:13.5px;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tm-info b{font-size:13.5px;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:flex;align-items:center;gap:6px}
+.tm-pos-badge{font-size:10.5px;font-family:'Geist Mono','JetBrains Mono',monospace;color:var(--accent);background:color-mix(in srgb, var(--accent) 14%, transparent);border:1px solid color-mix(in srgb, var(--accent) 32%, transparent);padding:1px 6px;border-radius:6px;flex:none}
 .tm-info span{font-size:11.5px;color:var(--m);font-family:'Geist Mono','JetBrains Mono',monospace;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .tm-actions{display:flex;gap:5px;flex:none;flex-wrap:wrap;justify-content:flex-end}
 .tm-mini-btn{
   padding:6px 9px;border-radius:8px;border:1px solid var(--aim-ink-25);background:var(--aim-ink-61);
   color:var(--aim-ink-62);font-size:11.5px;font-family:inherit;font-weight:600;cursor:pointer;transition:.2s
 }
-.tm-mini-btn:hover{background:var(--aim-ink-38);color:#fff}
+.tm-mini-btn:hover:not(:disabled){background:var(--aim-ink-38);color:#fff}
+.tm-mini-btn:disabled{opacity:.3;cursor:default}
+.tm-mini-btn.ord{padding:6px 8px;font-family:'Geist Mono','JetBrains Mono',monospace}
 .tm-mini-btn.hide{border-color:rgba(240,178,50,.35);color:#f5c451}
 .tm-mini-btn.show{border-color:rgba(35,165,90,.4);color:#4ade80}
 .tm-mini-btn.del{border-color:rgba(242,63,67,.35);color:#ff6b6e}
@@ -536,7 +558,7 @@ body.admin-unlocked .admin-lock-btn{color:var(--green);opacity:.9}
       <button type="button" class="cust-btn accent" id="mgr-add-btn">+ Adicionar Novo Membro ao Time</button>
 
       <div class="cust-section">
-        <div class="cust-label">Ativos no time (<span id="mgr-active-count">0</span>)</div>
+        <div class="cust-label">Ativos no time — arraste ou use ↑ ↓ para ordenar (<span id="mgr-active-count">0</span>)</div>
         <div class="tm-list" id="mgr-active-list"></div>
       </div>
 
@@ -629,6 +651,12 @@ body.admin-unlocked .admin-lock-btn{color:var(--green);opacity:.9}
     <div class="cust-section">
       <div class="cust-label">Preview do nome</div>
       <div class="cust-preview-nm" id="cust-preview">seu nome</div>
+    </div>
+
+    <!-- 0. Posição na exibição -->
+    <div class="cust-section">
+      <div class="cust-label">Posição na equipe (ordem no JSON)</div>
+      <select class="cust-input" id="cu-position"></select>
     </div>
 
     <!-- 1. Discord ID e @ -->
@@ -1325,7 +1353,7 @@ function renderCards() {
     grid.innerHTML = `<div class="empty-team-msg">Nenhum membro ativo no time no momento.</div>`;
   }
 
-  visibleProfiles.forEach(raw => {
+  visibleProfiles.forEach((raw, idx) => {
     const p = resolveProfileView(raw);
     if (p.status !== "offline") onlineCount++;
 
@@ -1368,6 +1396,10 @@ function renderCards() {
       .join("");
 
     card.innerHTML = `
+      <div class="card-order-btns">
+        <button class="card-ord-btn move-prev" type="button" title="Mover para posição anterior (#${idx})" ${idx === 0 ? "disabled" : ""}>←</button>
+        <button class="card-ord-btn move-next" type="button" title="Mover para próxima posição (#${idx + 2})" ${idx === visibleProfiles.length - 1 ? "disabled" : ""}>→</button>
+      </div>
       <div class="dc">${escapeHtml(p.deco || "")}</div>
       <button class="card-edit-btn" type="button" title="Editar ou remover membro" aria-label="Editar membro">
         <svg viewBox="0 0 24 24"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
@@ -1400,6 +1432,8 @@ function renderCards() {
       <div class="soc">${socialsHtml}</div>
     `;
 
+    card.querySelector(".move-prev").addEventListener("click", () => moveActiveMember(raw.id, idx - 1));
+    card.querySelector(".move-next").addEventListener("click", () => moveActiveMember(raw.id, idx + 1));
     card.querySelector(".card-edit-btn").addEventListener("click", () => openCustomize(raw.id));
     card.querySelector(".av-edit").addEventListener("click", () => openCustomize(raw.id));
     card.querySelector(".copy-un").addEventListener("click", () => {
@@ -1427,6 +1461,40 @@ function renderCards() {
 
   document.getElementById("onl").textContent = onlineCount;
   document.getElementById("sh-on").textContent = onlineCount;
+}
+
+/* ══ REORDENAR POSIÇÃO DOS MEMBROS NO JSON ══ */
+function setActiveMemberOrder(id, targetIndex) {
+  const active = appData.profiles.filter(p => !p.hidden);
+  const hidden = appData.profiles.filter(p => p.hidden);
+  const fromIdx = active.findIndex(p => p.id === id);
+  if (fromIdx === -1) return false;
+
+  const clampedTarget = Math.max(0, Math.min(active.length - 1, Number(targetIndex)));
+  if (fromIdx === clampedTarget) return false;
+
+  const [moved] = active.splice(fromIdx, 1);
+  active.splice(clampedTarget, 0, moved);
+  appData.profiles = [...active, ...hidden];
+  return true;
+}
+
+async function moveActiveMember(id, targetIndex) {
+  if (!isAdmin) return;
+  const changed = setActiveMemberOrder(id, targetIndex);
+  if (!changed) return;
+
+  const prof = appData.profiles.find(p => p.id === id);
+  const newPos = appData.profiles.filter(p => !p.hidden).findIndex(p => p.id === id) + 1;
+
+  applySiteSettings();
+  renderCards();
+  renderTeamManagerList();
+
+  const saved = await saveState();
+  if (saved && prof) {
+    toast(`${prof.name} movido para #${newPos} e salvo em dados.json`);
+  }
 }
 
 /* ══ ADICIONAR / REMOVER (OCULTAR OU APAGAR) ══ */
@@ -1505,6 +1573,8 @@ function openAdminManager(tabName = "team") {
   mgrOverlay.classList.add("open");
 }
 
+let draggedMemberId = null;
+
 function renderTeamManagerList() {
   const activeList = document.getElementById("mgr-active-list");
   const hiddenList = document.getElementById("mgr-hidden-list");
@@ -1515,22 +1585,64 @@ function renderTeamManagerList() {
   document.getElementById("mgr-hidden-count").textContent = hidden.length;
   document.getElementById("mgr-hidden-wrap").style.display = hidden.length ? "flex" : "none";
 
-  const buildRow = (p, isHidden) => {
+  const buildRow = (p, isHidden, idx = 0, total = 0) => {
     const resolved = resolveProfileView(p);
     const row = document.createElement("div");
     row.className = `tm-item ${isHidden ? "is-hidden" : ""}`;
+    if (!isHidden) row.draggable = true;
+
+    const orderBtnsHtml = !isHidden ? `
+      <button type="button" class="tm-mini-btn ord up" title="Subir posição" ${idx === 0 ? "disabled" : ""}>↑</button>
+      <button type="button" class="tm-mini-btn ord down" title="Descer posição" ${idx === total - 1 ? "disabled" : ""}>↓</button>
+    ` : "";
+
     row.innerHTML = `
       <img src="${resolved.avatar || DEFAULT_AVATAR}" alt="">
       <div class="tm-info">
-        <b>${escapeHtml(p.name)}</b>
+        <b>${!isHidden ? `<span class="tm-pos-badge">#${idx + 1}</span>` : ""}${escapeHtml(p.name)}</b>
         <span>${escapeHtml(p.role || p.id)}</span>
       </div>
       <div class="tm-actions">
+        ${orderBtnsHtml}
         <button type="button" class="tm-mini-btn edit">Editar</button>
         <button type="button" class="tm-mini-btn ${isHidden ? "show" : "hide"}">${isHidden ? "Readicionar" : "Ocultar"}</button>
         <button type="button" class="tm-mini-btn del">Apagar</button>
       </div>
     `;
+
+    if (!isHidden) {
+      row.querySelector(".up").addEventListener("click", () => moveActiveMember(p.id, idx - 1));
+      row.querySelector(".down").addEventListener("click", () => moveActiveMember(p.id, idx + 1));
+
+      row.addEventListener("dragstart", e => {
+        draggedMemberId = p.id;
+        row.classList.add("dragging");
+        if (e.dataTransfer) e.dataTransfer.effectAllowed = "move";
+      });
+      row.addEventListener("dragover", e => {
+        e.preventDefault();
+        if (draggedMemberId && draggedMemberId !== p.id) {
+          row.classList.add("drag-over");
+        }
+      });
+      row.addEventListener("dragleave", () => {
+        row.classList.remove("drag-over");
+      });
+      row.addEventListener("drop", async e => {
+        e.preventDefault();
+        row.classList.remove("drag-over");
+        if (draggedMemberId && draggedMemberId !== p.id) {
+          const fromId = draggedMemberId;
+          draggedMemberId = null;
+          await moveActiveMember(fromId, idx);
+        }
+      });
+      row.addEventListener("dragend", () => {
+        draggedMemberId = null;
+        row.classList.remove("dragging", "drag-over");
+      });
+    }
+
     row.querySelector(".edit").addEventListener("click", () => {
       mgrOverlay.classList.remove("open");
       openCustomize(p.id);
@@ -1555,7 +1667,7 @@ function renderTeamManagerList() {
   };
 
   activeList.innerHTML = active.length ? "" : `<div style="font-size:12.5px;color:var(--m)">Nenhum membro ativo.</div>`;
-  active.forEach(p => activeList.appendChild(buildRow(p, false)));
+  active.forEach((p, idx) => activeList.appendChild(buildRow(p, false, idx, active.length)));
 
   hiddenList.innerHTML = "";
   hidden.forEach(p => hiddenList.appendChild(buildRow(p, true)));
@@ -1878,6 +1990,21 @@ function openCustomize(profileId) {
   const hideBtn = document.getElementById("cust-toggle-hide");
   hideBtn.textContent = raw.hidden ? "Readicionar ao time" : "Ocultar do time (sem apagar)";
 
+  const posSelect = document.getElementById("cu-position");
+  const activeList = appData.profiles.filter(x => !x.hidden);
+  const currentActiveIdx = activeList.findIndex(x => x.id === profileId);
+  if (raw.hidden || currentActiveIdx === -1) {
+    posSelect.innerHTML = `<option value="-1">Oculto no momento (readicione para ordenar)</option>`;
+    posSelect.disabled = true;
+  } else {
+    posSelect.disabled = false;
+    posSelect.innerHTML = activeList.map((item, i) => {
+      const label = i === 0 ? "1º lugar (Topo)" : `${i + 1}º lugar`;
+      const who = item.id !== profileId ? ` — atual: ${escapeHtml(item.name)}` : " (posição atual)";
+      return `<option value="${i}" ${i === currentActiveIdx ? "selected" : ""}>${label}${who}</option>`;
+    }).join("");
+  }
+
   document.getElementById("cust-who").textContent = `${raw.id} · @${p.username}`;
   document.getElementById("cu-dc-id").value = raw.discordId || "";
   document.getElementById("cu-dc-user").value = raw.username || "";
@@ -2100,6 +2227,11 @@ document.getElementById("cust-save").addEventListener("click", async () => {
     glowColor: document.getElementById("cu-gc").value,
     glowSize: Number(document.getElementById("cu-gl").value) || 0
   };
+
+  const posSelect = document.getElementById("cu-position");
+  if (!posSelect.disabled && Number(posSelect.value) >= 0) {
+    setActiveMemberOrder(editingProfileId, Number(posSelect.value));
+  }
 
   const btn = document.getElementById("cust-save");
   btn.disabled = true;
