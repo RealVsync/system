@@ -135,6 +135,49 @@
             }
         },
         {
+            "id": "usr_mx3cu1oy",
+            "name": "𝗆𝖺𝖽𝗎",
+            "role": "Mulher do Chefe",
+            "discordId": "1334708224674238572",
+            "avatar": "https://cdn.discordapp.com/avatars/1334708224674238572/939294da4ad78e996a9564961db7fa67.png",
+            "bio": "Eu amo o Buxexa",
+            "hidden": false,
+            "socials": {
+                "discord": "https://discord.gg/RealVsync",
+                "instagram": "https://www.instagram.com/maduolivv_?lqvp=ZGJvNjhrYXdjaw%3D%3D&utm_source=qr",
+                "github": "",
+                "tiktok": "https://www.tiktok.com/@olivsv__?_r=1&_t=ZS-9Bq2BNjIIJI",
+                "youtube": "",
+                "website": ""
+            },
+            "username": "maduolivsv_",
+            "status": "auto",
+            "actMode": "auto",
+            "activity": {
+                "prefix": "Jogando",
+                "name": "",
+                "details": "",
+                "image": ""
+            },
+            "badges": [
+                "nitro",
+                "hypesquad",
+                "verified"
+            ],
+            "deco": "☾",
+            "style": {
+                "font": "Inter",
+                "size": 22,
+                "spacing": 0,
+                "c1": "#e83bc8",
+                "c2": "#000000",
+                "grad": true,
+                "border": "#000000",
+                "glowColor": "#ff38ca",
+                "glowSize": 17
+            }
+        },
+        {
             "id": "usr_mx39qsfx",
             "name": "Leeh",
             "role": "Líder Real Queens",
@@ -170,11 +213,11 @@
                 "size": 22,
                 "spacing": 0,
                 "c1": "#000000",
-                "c2": "#ff00bb",
+                "c2": "#46037c",
                 "grad": true,
-                "border": "#ffffff",
-                "glowColor": "#ff0000",
-                "glowSize": 0
+                "border": "#000000",
+                "glowColor": "#65008a",
+                "glowSize": 12
             }
         },
         {
