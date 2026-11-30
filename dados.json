@@ -47,9 +47,9 @@
                 "c1": "#ff0000",
                 "c2": "#ffffff",
                 "grad": true,
-                "border": "#000000",
+                "border": "#ff0000",
                 "glowColor": "#ff0000",
-                "glowSize": 44
+                "glowSize": 52
             }
         },
         {
@@ -90,9 +90,9 @@
                 "c1": "#000000",
                 "c2": "#ffffff",
                 "grad": true,
-                "border": "#000000",
+                "border": "#ffffff",
                 "glowColor": "#ffffff",
-                "glowSize": 23
+                "glowSize": 34
             }
         },
         {
@@ -129,9 +129,48 @@
                 "c1": "#000000",
                 "c2": "#ffffff",
                 "grad": true,
-                "border": "#000000",
+                "border": "#ffffff",
                 "glowColor": "#ffffff",
-                "glowSize": 25
+                "glowSize": 35
+            }
+        },
+        {
+            "id": "usr_mx3g0lsf",
+            "name": "d'",
+            "role": "Resp. Geral",
+            "discordId": "1510386071803003004",
+            "avatar": "https://cdn.discordapp.com/avatars/1510386071803003004/a95c48bce722f2e316904a764cbc0826.png",
+            "bio": ".gg/RealVsync",
+            "hidden": false,
+            "socials": {
+                "discord": "https://discord.gg/realvsync",
+                "instagram": "",
+                "github": "",
+                "tiktok": "https://www.tiktok.com/@realvsync0?is_from_webapp=1&sender_device=pc",
+                "youtube": "",
+                "website": ""
+            },
+            "username": "gerenic.",
+            "status": "auto",
+            "actMode": "auto",
+            "activity": {
+                "prefix": "Jogando",
+                "name": "",
+                "details": "",
+                "image": ""
+            },
+            "badges": [],
+            "deco": "",
+            "style": {
+                "font": "Inter",
+                "size": 22,
+                "spacing": 0,
+                "c1": "#dedede",
+                "c2": "#000000",
+                "grad": false,
+                "border": "#ffffff",
+                "glowColor": "#ffffff",
+                "glowSize": 31
             }
         },
         {
@@ -169,12 +208,12 @@
                 "font": "Inter",
                 "size": 22,
                 "spacing": 0,
-                "c1": "#e83bc8",
+                "c1": "#fb00ff",
                 "c2": "#000000",
                 "grad": true,
-                "border": "#000000",
-                "glowColor": "#ff38ca",
-                "glowSize": 17
+                "border": "#fb00ff",
+                "glowColor": "#fb00ff",
+                "glowSize": 20
             }
         },
         {
@@ -215,9 +254,9 @@
                 "c1": "#000000",
                 "c2": "#46037c",
                 "grad": true,
-                "border": "#000000",
+                "border": "#65008a",
                 "glowColor": "#65008a",
-                "glowSize": 12
+                "glowSize": 16
             }
         },
         {
@@ -258,9 +297,9 @@
                 "c1": "#3700ff",
                 "c2": "#000000",
                 "grad": true,
-                "border": "#ffffff",
-                "glowColor": "#8b5cf6",
-                "glowSize": 0
+                "border": "#000000",
+                "glowColor": "#2b00ff",
+                "glowSize": 6
             }
         },
         {
@@ -301,9 +340,9 @@
                 "c1": "#22c3c0",
                 "c2": "#000000",
                 "grad": true,
-                "border": "#ffffff",
-                "glowColor": "#ff0000",
-                "glowSize": 0
+                "border": "#000000",
+                "glowColor": "#00d5ff",
+                "glowSize": 8
             }
         },
         {
@@ -342,9 +381,9 @@
                 "c1": "#ff00ea",
                 "c2": "#c0c0c0",
                 "grad": false,
-                "border": "#ffffff",
-                "glowColor": "#ff0000",
-                "glowSize": 0
+                "border": "#fb00ff",
+                "glowColor": "#fb00ff",
+                "glowSize": 2
             }
         },
         {
@@ -381,7 +420,7 @@
                 "c1": "#ff0000",
                 "c2": "#c0c0c0",
                 "grad": false,
-                "border": "#ffffff",
+                "border": "#ff0000",
                 "glowColor": "#ff0000",
                 "glowSize": 0
             }
@@ -424,7 +463,7 @@
                 "c1": "#ff0000",
                 "c2": "#c0c0c0",
                 "grad": false,
-                "border": "#ffffff",
+                "border": "#ff0000",
                 "glowColor": "#ff0000",
                 "glowSize": 0
             }
@@ -463,7 +502,7 @@
                 "c1": "#ff0000",
                 "c2": "#c0c0c0",
                 "grad": false,
-                "border": "#ffffff",
+                "border": "#ff0000",
                 "glowColor": "#ff0000",
                 "glowSize": 0
             }
