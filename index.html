@@ -2303,7 +2303,7 @@ overlay.addEventListener("click", e => { if (e.target === overlay) overlay.class
   setInterval(() => {
     if (descendoPara7k) {
       // Bateu 16 mil (ou iniciou acima): desce devagarzinho (1 ou 2 por vez) até 7.000
-      const queda = Math.random() < 0.5 ? 1 : 2;
+      const queda = Math.random() < 0.5 ? 0 : 0;
       currentViews = Math.max(7000, currentViews - queda);
 
       if (currentViews <= 7000) {
@@ -2312,7 +2312,7 @@ overlay.addEventListener("click", e => { if (e.target === overlay) overlay.class
     } else {
       // Oscilação natural entre 200 e 20.000: quando desce, cai 1; quando sobe, ganha 2
       if (Math.random() < 0.5) {
-        currentViews = Math.min(20000, currentViews + 2);
+        currentViews = Math.min(20000, currentViews + 3);
       } else {
         currentViews = Math.max(200, currentViews - 1);
       }
