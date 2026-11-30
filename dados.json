@@ -333,7 +333,50 @@
                 "font": "Inter",
                 "size": 22,
                 "spacing": 0,
-                "c1": "#ffffff",
+                "c1": "#ff0000",
+                "c2": "#c0c0c0",
+                "grad": false,
+                "border": "#ffffff",
+                "glowColor": "#ff0000",
+                "glowSize": 0
+            }
+        },
+        {
+            "id": "usr_mx3axie7",
+            "name": "᲼Junin",
+            "role": "Gg / EqpVsync",
+            "discordId": "883314807661551647",
+            "avatar": "https://cdn.discordapp.com/avatars/883314807661551647/3a825a0eafbc62102a874f4a22481ca8.png",
+            "bio": "Quem avisa amigo é; quem não ouve vira história.",
+            "hidden": false,
+            "socials": {
+                "discord": "",
+                "instagram": "",
+                "github": "",
+                "tiktok": "https://www.tiktok.com/@juninx1343",
+                "youtube": "",
+                "website": ""
+            },
+            "username": "ov5s7",
+            "status": "auto",
+            "actMode": "auto",
+            "activity": {
+                "prefix": "Jogando",
+                "name": "",
+                "details": "",
+                "image": ""
+            },
+            "badges": [
+                "nitro",
+                "hypesquad",
+                "verified"
+            ],
+            "deco": "",
+            "style": {
+                "font": "Inter",
+                "size": 22,
+                "spacing": 0,
+                "c1": "#ff0000",
                 "c2": "#c0c0c0",
                 "grad": false,
                 "border": "#ffffff",
