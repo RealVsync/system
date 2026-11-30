@@ -53,49 +53,6 @@
             }
         },
         {
-            "id": "usr_mx372t59",
-            "name": "Seven Vsync",
-            "role": "Moderador",
-            "discordId": "1279558359611211817",
-            "avatar": "",
-            "bio": ".gg/RealVsync",
-            "hidden": false,
-            "socials": {
-                "discord": "https://discord.gg/realvsync",
-                "instagram": "",
-                "github": "",
-                "tiktok": "https://www.tiktok.com/@lockingduvsync?lang=pt-BR",
-                "youtube": "",
-                "website": ""
-            },
-            "username": "1y7e3",
-            "status": "auto",
-            "actMode": "auto",
-            "activity": {
-                "prefix": "Jogando",
-                "name": "",
-                "details": "",
-                "image": ""
-            },
-            "badges": [
-                "nitro",
-                "boost",
-                "verified"
-            ],
-            "deco": "",
-            "style": {
-                "font": "Inter",
-                "size": 22,
-                "spacing": 0,
-                "c1": "#3700ff",
-                "c2": "#000000",
-                "grad": true,
-                "border": "#ffffff",
-                "glowColor": "#8b5cf6",
-                "glowSize": 0
-            }
-        },
-        {
             "id": "usr_mx376gn8",
             "name": "Wm",
             "role": "Sub Owner",
@@ -174,6 +131,49 @@
                 "grad": true,
                 "border": "#ffffff",
                 "glowColor": "#ff0000",
+                "glowSize": 0
+            }
+        },
+        {
+            "id": "usr_mx372t59",
+            "name": "Seven Vsync",
+            "role": "Moderador",
+            "discordId": "1279558359611211817",
+            "avatar": "",
+            "bio": ".gg/RealVsync",
+            "hidden": false,
+            "socials": {
+                "discord": "https://discord.gg/realvsync",
+                "instagram": "",
+                "github": "",
+                "tiktok": "https://www.tiktok.com/@lockingduvsync?lang=pt-BR",
+                "youtube": "",
+                "website": ""
+            },
+            "username": "1y7e3",
+            "status": "auto",
+            "actMode": "auto",
+            "activity": {
+                "prefix": "Jogando",
+                "name": "",
+                "details": "",
+                "image": ""
+            },
+            "badges": [
+                "nitro",
+                "boost",
+                "verified"
+            ],
+            "deco": "",
+            "style": {
+                "font": "Inter",
+                "size": 22,
+                "spacing": 0,
+                "c1": "#3700ff",
+                "c2": "#000000",
+                "grad": true,
+                "border": "#ffffff",
+                "glowColor": "#8b5cf6",
                 "glowSize": 0
             }
         },
