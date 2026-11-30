@@ -186,7 +186,7 @@
             "bio": ".gg/RealVsync",
             "hidden": false,
             "socials": {
-                "discord": "",
+                "discord": "https://discord.gg/zzCDPge6b",
                 "instagram": "https://www.instagram.com/_leticiakelly94?bqrl=MWJia3Q3Ym0xeWUxMw%3D%3D&utm_source=qr",
                 "github": "",
                 "tiktok": "https://www.tiktok.com/@leehkx_?_r=1&_t=ZS-9BpwwsOb0s8",
@@ -268,7 +268,7 @@
             "bio": "sla a gente pode falar que se ama sem nem saber o que é amor",
             "hidden": false,
             "socials": {
-                "discord": "",
+                "discord": "https://discord.gg/zzCDPge6b",
                 "instagram": "https://www.instagram.com/v3sk___/",
                 "github": "",
                 "tiktok": "https://www.tiktok.com/@ikaralhou",
@@ -295,6 +295,45 @@
                 "size": 22,
                 "spacing": 0,
                 "c1": "#ff0000",
+                "c2": "#c0c0c0",
+                "grad": false,
+                "border": "#ffffff",
+                "glowColor": "#ff0000",
+                "glowSize": 0
+            }
+        },
+        {
+            "id": "usr_mx3aikg0",
+            "name": "𝕭𝖔𝖘𝖘†",
+            "role": "Gg / EqpVsync",
+            "discordId": "1320412953823936555",
+            "avatar": "https://cdn.discordapp.com/avatars/1320412953823936555/6f4c0983cf6c5645cc32ffeb1481f8b9.png",
+            "bio": "Da sua derrota ninguém quer um gole, mas da sua vitória todos querem uma taça cheia.",
+            "hidden": false,
+            "socials": {
+                "discord": "https://discord.gg/RealVsync",
+                "instagram": "https://www.instagram.com/pedro.h.017?bqrl=MW5od3J3MTZpaDdieg==",
+                "github": "",
+                "tiktok": "https://tiktok.com/@machado.rvs777",
+                "youtube": "",
+                "website": ""
+            },
+            "username": "omaisswag",
+            "status": "auto",
+            "actMode": "auto",
+            "activity": {
+                "prefix": "Jogando",
+                "name": "",
+                "details": "",
+                "image": ""
+            },
+            "badges": [],
+            "deco": "",
+            "style": {
+                "font": "Inter",
+                "size": 22,
+                "spacing": 0,
+                "c1": "#ffffff",
                 "c2": "#c0c0c0",
                 "grad": false,
                 "border": "#ffffff",
