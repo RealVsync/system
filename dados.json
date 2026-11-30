@@ -53,6 +53,49 @@
             }
         },
         {
+            "id": "usr_mx372t59",
+            "name": "Seven Vsync",
+            "role": "Moderador",
+            "discordId": "1279558359611211817",
+            "avatar": "",
+            "bio": ".gg/RealVsync",
+            "hidden": false,
+            "socials": {
+                "discord": "https://discord.gg/realvsync",
+                "instagram": "",
+                "github": "",
+                "tiktok": "https://www.tiktok.com/@lockingduvsync?lang=pt-BR",
+                "youtube": "",
+                "website": ""
+            },
+            "username": "1y7e3",
+            "status": "auto",
+            "actMode": "auto",
+            "activity": {
+                "prefix": "Jogando",
+                "name": "",
+                "details": "",
+                "image": ""
+            },
+            "badges": [
+                "nitro",
+                "boost",
+                "verified"
+            ],
+            "deco": "",
+            "style": {
+                "font": "Inter",
+                "size": 22,
+                "spacing": 0,
+                "c1": "#3700ff",
+                "c2": "#000000",
+                "grad": true,
+                "border": "#ffffff",
+                "glowColor": "#8b5cf6",
+                "glowSize": 0
+            }
+        },
+        {
             "id": "usr_mx376gn8",
             "name": "Wm",
             "role": "Sub Owner",
@@ -135,22 +178,61 @@
             }
         },
         {
-            "id": "usr_mx372t59",
-            "name": "Seven Vsync",
-            "role": "Moderador",
-            "discordId": "1279558359611211817",
+            "id": "usr_mx37z3z3",
+            "name": "Federal",
+            "role": "Gg / EqpVsync",
+            "discordId": "1488907932652409075",
             "avatar": "",
-            "bio": "",
+            "bio": "seja a referencia com o dom que deus te deu",
             "hidden": false,
             "socials": {
                 "discord": "https://discord.gg/realvsync",
                 "instagram": "",
                 "github": "",
-                "tiktok": "https://www.tiktok.com/@lockingduvsync?lang=pt-BR",
+                "tiktok": "https://www.tiktok.com/@_paq22?_r=1&_t=ZS-9BpuyhVdMtI",
                 "youtube": "",
                 "website": ""
             },
-            "username": "1y7e3",
+            "username": "longedafebem",
+            "status": "auto",
+            "actMode": "auto",
+            "activity": {
+                "prefix": "Jogando",
+                "name": "",
+                "details": "",
+                "image": ""
+            },
+            "badges": [],
+            "deco": "",
+            "style": {
+                "font": "Inter",
+                "size": 22,
+                "spacing": 0,
+                "c1": "#ff0000",
+                "c2": "#c0c0c0",
+                "grad": false,
+                "border": "#ffffff",
+                "glowColor": "#ff0000",
+                "glowSize": 0
+            }
+        },
+        {
+            "id": "usr_mx38pccf",
+            "name": "V3sk",
+            "role": "Gg / EqpVsync",
+            "discordId": "1448918162660786196",
+            "avatar": "",
+            "bio": "sla a gente pode falar que se ama sem nem saber o que é amor",
+            "hidden": false,
+            "socials": {
+                "discord": "",
+                "instagram": "https://www.instagram.com/v3sk___/",
+                "github": "",
+                "tiktok": "https://www.tiktok.com/@ikaralhou",
+                "youtube": "",
+                "website": ""
+            },
+            "username": "v3sk",
             "status": "auto",
             "actMode": "auto",
             "activity": {
@@ -161,37 +243,20 @@
             },
             "badges": [
                 "nitro",
-                "boost",
-                "verified"
+                "verified",
+                "hypesquad"
             ],
             "deco": "",
             "style": {
                 "font": "Inter",
                 "size": 22,
                 "spacing": 0,
-                "c1": "#3700ff",
-                "c2": "#000000",
-                "grad": true,
+                "c1": "#ff0000",
+                "c2": "#c0c0c0",
+                "grad": false,
                 "border": "#ffffff",
-                "glowColor": "#8b5cf6",
+                "glowColor": "#ff0000",
                 "glowSize": 0
-            }
-        },
-        {
-            "id": "usr_mx37z3z3",
-            "name": "Membro 05",
-            "role": "Member",
-            "discordId": "",
-            "avatar": "",
-            "bio": "",
-            "hidden": false,
-            "socials": {
-                "discord": "",
-                "instagram": "",
-                "github": "",
-                "tiktok": "",
-                "youtube": "",
-                "website": ""
             }
         }
     ]
