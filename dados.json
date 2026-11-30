@@ -385,6 +385,49 @@
             }
         },
         {
+            "id": "usr_mx3qbil1",
+            "name": "! شيكوكز",
+            "role": "Suporte",
+            "discordId": "1214993768445517888",
+            "avatar": "https://cdn.discordapp.com/avatars/1214993768445517888/c7e56a2af301f4fed6b51aaa84b5e6be.png",
+            "bio": "Maquinista do trem bala",
+            "hidden": false,
+            "socials": {
+                "discord": "https://discord.gg/RealVsync",
+                "instagram": "https://www.instagram.com/rikelme.fxp4/",
+                "github": "",
+                "tiktok": "https://www.tiktok.com/@chciokz.1p2c",
+                "youtube": "",
+                "website": ""
+            },
+            "username": "chicokz",
+            "status": "auto",
+            "actMode": "auto",
+            "activity": {
+                "prefix": "Jogando",
+                "name": "",
+                "details": "",
+                "image": ""
+            },
+            "badges": [
+                "hypesquad",
+                "nitro",
+                "verified"
+            ],
+            "deco": "",
+            "style": {
+                "font": "Inter",
+                "size": 22,
+                "spacing": 0,
+                "c1": "#00d5ff",
+                "c2": "#000000",
+                "grad": true,
+                "border": "#000000",
+                "glowColor": "#00d5ff",
+                "glowSize": 11
+            }
+        },
+        {
             "id": "usr_mx3hc5sq",
             "name": "Mist",
             "role": "Suporte",
