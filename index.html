@@ -2299,18 +2299,30 @@ overlay.addEventListener("click", e => { if (e.target === overlay) overlay.class
   renderViews(false);
 
   // Atualiza a cada 5 segundos simulando acessos naturais
+  // Atualiza a cada 5 segundos simulando acessos naturais
   setInterval(() => {
-    if (currentViews > 150) {
-      // Acima de 150: desce 3 números a cada 5 segundos
-      currentViews = Math.max(10, currentViews - 3);
-    } else if (currentViews < 150) {
-      // Abaixo de 150: sobe de 1 a 3 acessos de forma natural
-      const stepUp = Math.floor(Math.random() * 3) + 1;
-      currentViews = Math.min(389, currentViews + stepUp);
+    if (descendoPara7k) {
+      // Bateu 16 mil (ou iniciou acima): desce devagarzinho (1 ou 2 por vez) até 7.000
+      const queda = Math.random() < 0.5 ? 1 : 2;
+      currentViews = Math.max(7000, currentViews - queda);
+
+      if (currentViews <= 7000) {
+        descendoPara7k = false;
+      }
     } else {
-      // Se bater exatamente em 150, oscila naturalmente (+1 ou -1)
-      currentViews += Math.random() < 0.5 ? 1 : -1;
+      // Oscilação natural entre 200 e 20.000: quando desce, cai 1; quando sobe, ganha 2
+      if (Math.random() < 0.5) {
+        currentViews = Math.min(20000, currentViews + 2);
+      } else {
+        currentViews = Math.max(200, currentViews - 1);
+      }
+
+      // Ao atingir 16.000, ativa a descida lenta até 7.000
+      if (currentViews >= 16000) {
+        descendoPara7k = true;
+      }
     }
+
     renderViews(true);
   }, 5000);
 
