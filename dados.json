@@ -674,6 +674,45 @@
                 "glowColor": "#ff0000",
                 "glowSize": 0
             }
+        },
+        {
+            "id": "usr_mx4zxfir",
+            "name": "𝖺𝗌𝗉𝖾𝖼𝗍𝗁",
+            "role": "Gg / EqpVsync",
+            "discordId": "1233908063644156039",
+            "avatar": "https://cdn.discordapp.com/avatars/1233908063644156039/8815408fb3caa367894a31b5bacbbe64.png",
+            "bio": "No final ninguém muda por vc, então não espere nada de ninguém, viva sua vida da melhor forma.",
+            "hidden": false,
+            "socials": {
+                "discord": "https://discord.gg/realvsync",
+                "instagram": "",
+                "github": "",
+                "tiktok": "https://www.tiktok.com/@808idkx?is_from_webapp=1&sender_device=pc",
+                "youtube": "",
+                "website": ""
+            },
+            "username": "drakzin123_",
+            "status": "auto",
+            "actMode": "auto",
+            "activity": {
+                "prefix": "Jogando",
+                "name": "",
+                "details": "",
+                "image": ""
+            },
+            "badges": [],
+            "deco": "",
+            "style": {
+                "font": "Inter",
+                "size": 22,
+                "spacing": 0,
+                "c1": "#ff0000",
+                "c2": "#c0c0c0",
+                "grad": false,
+                "border": "#ff0000",
+                "glowColor": "#ff0000",
+                "glowSize": 0
+            }
         }
     ]
 }
