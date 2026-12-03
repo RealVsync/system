@@ -713,6 +713,135 @@
                 "glowColor": "#ff0000",
                 "glowSize": 0
             }
+        },
+        {
+            "id": "usr_mx7ufsu0",
+            "name": "! Khalifa '')",
+            "role": "Gg / EqpVsync",
+            "discordId": "915320327242932235",
+            "avatar": "https://cdn.discordapp.com/avatars/915320327242932235/19789d469bf4fd26da230a24ba9dd97b.png",
+            "bio": "Predestinated to win.",
+            "hidden": false,
+            "socials": {
+                "discord": "https://discord.gg/realvsync",
+                "instagram": "",
+                "github": "",
+                "tiktok": "https://www.tiktok.com/@vkhalifafvm?_r=1&_t=ZS-9BvOi5EUwOi",
+                "youtube": "",
+                "website": ""
+            },
+            "username": "khalifa_1v99",
+            "status": "auto",
+            "actMode": "auto",
+            "activity": {
+                "prefix": "Jogando",
+                "name": "",
+                "details": "",
+                "image": ""
+            },
+            "badges": [
+                "nitro",
+                "hypesquad",
+                "verified"
+            ],
+            "deco": "",
+            "style": {
+                "font": "Inter",
+                "size": 22,
+                "spacing": 0,
+                "c1": "#ff0000",
+                "c2": "#c0c0c0",
+                "grad": false,
+                "border": "#ff0000",
+                "glowColor": "#ff0000",
+                "glowSize": 0
+            }
+        },
+        {
+            "id": "usr_mx7uil1z",
+            "name": "slyce",
+            "role": "Gg / EqpVsync",
+            "discordId": "1543838251519836214",
+            "avatar": "https://cdn.discordapp.com/avatars/1543838251519836214/3cdb2e41bf65955b7cdd69d4b87ed47d.png",
+            "bio": "Suportanto o processo para viver o propósito",
+            "hidden": false,
+            "socials": {
+                "discord": "https://discord.gg/realvsync",
+                "instagram": "",
+                "github": "",
+                "tiktok": "https://www.tiktok.com/@d4laq",
+                "youtube": "",
+                "website": ""
+            },
+            "username": "slycew",
+            "status": "auto",
+            "actMode": "auto",
+            "activity": {
+                "prefix": "Jogando",
+                "name": "",
+                "details": "",
+                "image": ""
+            },
+            "badges": [
+                "nitro",
+                "hypesquad",
+                "verified"
+            ],
+            "deco": "",
+            "style": {
+                "font": "Inter",
+                "size": 22,
+                "spacing": 0,
+                "c1": "#ff0000",
+                "c2": "#c0c0c0",
+                "grad": false,
+                "border": "#ff0000",
+                "glowColor": "#ff0000",
+                "glowSize": 0
+            }
+        },
+        {
+            "id": "usr_mx7ul5m7",
+            "name": "canivete",
+            "role": "Gg / EqpVsync",
+            "discordId": "1395622918490292314",
+            "avatar": "https://cdn.discordapp.com/avatars/1395622918490292314/8cfffab486b2331e8f0a901c17a11662.png",
+            "bio": ".gg/RealVsync",
+            "hidden": false,
+            "socials": {
+                "discord": "https://discord.gg/realvsync",
+                "instagram": "",
+                "github": "",
+                "tiktok": "",
+                "youtube": "",
+                "website": ""
+            },
+            "username": "ph_25062929",
+            "status": "auto",
+            "actMode": "auto",
+            "activity": {
+                "prefix": "Jogando",
+                "name": "",
+                "details": "",
+                "image": ""
+            },
+            "badges": [
+                "nitro",
+                "hypesquad",
+                "verified"
+            ],
+            "deco": "",
+            "style": {
+                "font": "Inter",
+                "size": 22,
+                "spacing": 0,
+                "c1": "#ff0000",
+                "c2": "#c0c0c0",
+                "grad": false,
+                "border": "#ff0000",
+                "glowColor": "#ff0000",
+                "glowSize": 0
+            }
         }
     ]
 }
