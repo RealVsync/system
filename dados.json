@@ -428,6 +428,49 @@
             }
         },
         {
+            "id": "usr_mx4zdnyz",
+            "name": "vortexy",
+            "role": "Suporte",
+            "discordId": "1497828987093651578",
+            "avatar": "https://cdn.discordapp.com/avatars/1497828987093651578/a72117a1edf04c3c3184a4154e6e1a08.png",
+            "bio": "faça dinheiro vivo ou morra tentando.",
+            "hidden": false,
+            "socials": {
+                "discord": "https://discord.gg/realvsync",
+                "instagram": "https://www.instagram.com/amotokyoghoul/",
+                "github": "",
+                "tiktok": "https://www.tiktok.com/@rudeus_____",
+                "youtube": "",
+                "website": ""
+            },
+            "username": "abracam",
+            "status": "auto",
+            "actMode": "auto",
+            "activity": {
+                "prefix": "Jogando",
+                "name": "",
+                "details": "",
+                "image": ""
+            },
+            "badges": [
+                "nitro",
+                "hypesquad",
+                "verified"
+            ],
+            "deco": "",
+            "style": {
+                "font": "Inter",
+                "size": 22,
+                "spacing": 0,
+                "c1": "#00d5ff",
+                "c2": "#c0c0c0",
+                "grad": false,
+                "border": "#00d5ff",
+                "glowColor": "#00d5ff",
+                "glowSize": 14
+            }
+        },
+        {
             "id": "usr_mx3hc5sq",
             "name": "Mist",
             "role": "Suporte",
@@ -619,49 +662,6 @@
                 "image": ""
             },
             "badges": [],
-            "deco": "",
-            "style": {
-                "font": "Inter",
-                "size": 22,
-                "spacing": 0,
-                "c1": "#ff0000",
-                "c2": "#c0c0c0",
-                "grad": false,
-                "border": "#ff0000",
-                "glowColor": "#ff0000",
-                "glowSize": 0
-            }
-        },
-        {
-            "id": "usr_mx4zdnyz",
-            "name": "vortexy",
-            "role": "Gg / EqpVsync",
-            "discordId": "1497828987093651578",
-            "avatar": "https://cdn.discordapp.com/avatars/1497828987093651578/a72117a1edf04c3c3184a4154e6e1a08.png",
-            "bio": "faça dinheiro vivo ou morra tentando.",
-            "hidden": false,
-            "socials": {
-                "discord": "https://discord.gg/realvsync",
-                "instagram": "https://www.instagram.com/amotokyoghoul/",
-                "github": "",
-                "tiktok": "https://www.tiktok.com/@rudeus_____",
-                "youtube": "",
-                "website": ""
-            },
-            "username": "abracam",
-            "status": "auto",
-            "actMode": "auto",
-            "activity": {
-                "prefix": "Jogando",
-                "name": "",
-                "details": "",
-                "image": ""
-            },
-            "badges": [
-                "nitro",
-                "hypesquad",
-                "verified"
-            ],
             "deco": "",
             "style": {
                 "font": "Inter",
