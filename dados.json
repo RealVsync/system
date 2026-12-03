@@ -120,7 +120,11 @@
                 "details": "",
                 "image": ""
             },
-            "badges": [],
+            "badges": [
+                "nitro",
+                "hypesquad",
+                "verified"
+            ],
             "deco": "",
             "style": {
                 "font": "Inter",
@@ -159,7 +163,11 @@
                 "details": "",
                 "image": ""
             },
-            "badges": [],
+            "badges": [
+                "nitro",
+                "verified",
+                "hypesquad"
+            ],
             "deco": "",
             "style": {
                 "font": "Inter",
@@ -327,7 +335,11 @@
                 "details": "",
                 "image": ""
             },
-            "badges": [],
+            "badges": [
+                "nitro",
+                "hypesquad",
+                "verified"
+            ],
             "deco": "",
             "style": {
                 "font": "Inter",
@@ -661,7 +673,11 @@
                 "details": "",
                 "image": ""
             },
-            "badges": [],
+            "badges": [
+                "nitro",
+                "hypesquad",
+                "verified"
+            ],
             "deco": "",
             "style": {
                 "font": "Inter",
@@ -700,7 +716,11 @@
                 "details": "",
                 "image": ""
             },
-            "badges": [],
+            "badges": [
+                "nitro",
+                "hypesquad",
+                "verified"
+            ],
             "deco": "",
             "style": {
                 "font": "Inter",
